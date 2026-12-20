@@ -1,0 +1,31 @@
+# Godot 4
+.godot/
+/android/
+
+# Builds exportados (publique em Vercel, Cloudflare ou itch.io, não no Git)
+export/
+*.apk
+*.aab
+*.ipa
+
+# Credenciais de assinatura
+*.keystore
+*.jks
+export_credentials.cfg
+
+# Arquivos de trabalho de arte (ficam na pasta compartilhada)
+*.kra
+*.kra~
+*.psd
+*.xcf
+*.pdn
+/scans/
+/trabalho/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*~
+.idea/

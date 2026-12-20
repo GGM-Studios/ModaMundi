@@ -1,0 +1,245 @@
+# Moda Mundi (nome provisório)
+
+> Jogo 2D de moda para navegador, sobre liberdade criativa na montagem de looks femininos que combinam a cultura de diferentes regiões do mundo.
+
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
+![Capa do jogo](docs/img/capa.png) <!-- [A PREENCHER] -->
+
+## Sobre
+
+**Moda Mundi** é um jogo indie de moda no estilo *dress-up*, feito para ser leve, rápido e visual, principalmente no celular. O jogador monta looks misturando peças de seis coleções inspiradas em culturas de diferentes regiões, e experimenta **cor, textura e forma**.
+
+O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e de design de moda.
+
+**Público:** pessoas interessadas em moda, meninas de 8 a 15 anos e jogadores casuais que buscam entretenimento leve e rápido no smartphone.
+
+### Princípios
+
+- Sem notas, rankings ou avaliação dos looks. Os pedidos têm checklist objetivo: cumpriu ou não cumpriu.
+- Liberdade criativa em primeiro lugar.
+- Diversidade cultural com contextualização e respeito.
+- As estrelas (douradas e azuis) são apenas o ícone de que há um pedido naquela região. Não são nota.
+
+## Status
+
+🚧 **Em preparação.** Desenvolvimento previsto de 20/12/2026 até a primeira semana de fevereiro de 2027 (6 semanas).
+
+## Jogue
+
+| Onde | Link |
+|---|---|
+| Navegador (Vercel ou Cloudflare) | [A PREENCHER] |
+| itch.io | [A PREENCHER] |
+| Android | [A PREENCHER] (se der) |
+| iOS | [A PREENCHER] (se der) |
+
+## Como o jogo funciona
+
+```mermaid
+flowchart TD
+  A[Tela inicial] --> B[Menu]
+  B --> C[Jogar]
+  B --> G[Galeria]
+  B --> O[Opções]
+  B --> S[Sobre e créditos]
+  C --> L[Modo livre]
+  C --> P[Modo pedidos]
+  L --> M[Montar personagem] --> AT[Ateliê] --> F[Foto] --> CRL[Capa de revista opcional]
+  P --> D[Diálogo com o cliente] --> AT2[Ateliê] --> E[Entregar look] --> FA[Receber fama] --> CR[Capa de revista opcional]
+  FA --> LJ[Loja]
+```
+
+### Modo livre
+Sem objetivos. O jogador monta o personagem (cor, olhos, boca, orelhas e mais), veste o look no ateliê, tira a foto e, se quiser, monta uma capa de revista.
+
+### Modo pedidos
+Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateliê, entrega e recebe **fama**.
+
+- **6 pedidos principais** (estrela dourada), um por região.
+- **Pedidos secundários** (estrela azul), liberados depois dos principais.
+- **Checklist:** coleção(ões), tipo de peça (calça ou saia, camisa ou vestido), cor e textura.
+- A graça está em misturar peças de culturas, cores e padrões diferentes.
+
+### Fama e loja
+**Fama** é a moeda do jogo. Com ela o jogador compra na loja novas peças, acessórios e, possivelmente, formatos de rosto e tons de pele.
+
+### Ateliê
+Montagem do look com **Cor, Textura e Forma (CTF)**. O contexto cultural de cada peça aparece no jogo, possivelmente dentro do ateliê.
+
+### Foto e galeria
+Captura do look, download em PNG e galeria dos looks salvos.
+
+## Coleções
+
+6 coleções, cada uma com 6 a 8 peças (36 a 48 no total). Cada coleção é um botão com o nome ou ícone da região.
+
+1. América do Norte
+2. América Latina
+3. Norte da África
+4. Sul da África
+5. Ásia
+6. Oceânia
+
+## Funcionalidades
+
+**Versão 1**
+- Modo livre e modo pedidos
+- Montagem de personagem (modo livre)
+- Montagem de look por cor, textura e forma
+- 6 coleções, com contexto cultural
+- Pedidos com checklist, fama e loja
+- Foto com download de PNG, galeria e capa de revista opcional (nos dois modos)
+- Salvamento local, sem login
+- Português e inglês
+- Web, e Android/iOS se der
+
+**Se sobrar tempo**
+- Capa de revista editável: texto, cores, filtros e stickers
+- Reações ao vestir uma peça (💓 👍 😝 😄)
+- Efeitos sonoros e visuais
+
+**Fora do escopo**
+- Telemetria
+- Cadastro e login
+- Notas, rankings e avaliação
+
+## Plataformas
+
+| Plataforma | Situação |
+|---|---|
+| Web (HTML5) | Principal |
+| Android | Se der |
+| iOS | Se der (exige Mac e Xcode) |
+
+Navegadores e aparelhos testados: [A PREENCHER].
+
+## Tecnologia
+
+- **Engine:** Godot 4.8
+- **Exportação:** Web (HTML5), Android e iOS (se der)
+- **Hospedagem:** Vercel ou Cloudflare, e itch.io
+- **Renderer:** Compatibility (necessário para Web) `[A CONFIRMAR]`
+- **Salvamento:** JSON em `user://` (IndexedDB no navegador)
+- **Cor e textura:** shader sobre peças em tons de cinza `[A CONFIRMAR]`
+- **Dados das peças:** `ItemData` (Resource do Godot) `[A CONFIRMAR]`
+- **Dependências e plugins:** [A PREENCHER]
+
+### Como rodar
+
+1. Instale o **Godot 4.8**.
+2. Clone o repositório.
+3. Abra `project.godot` no Godot.
+4. Para jogar: aperte F5.
+5. Para exportar para Web: `Projeto > Exportar > Web`. Teste servindo a pasta exportada por HTTP, sem abrir o `.html` direto.
+
+### Estrutura do repositório `[PROPOSTA]`
+
+```
+/
+├── project.godot
+├── README.md
+├── README.en.md
+├── AGENTS.md
+├── docs/            documentação para desenvolvedores
+├── src/             cenas e scripts
+├── data/            ItemData, pedidos e textos
+├── assets/
+│   ├── pieces/      <regiao>/<tipo>/ (superior, inferior, ...)
+│   ├── character/   corpo, cabelo, olhos, boca, orelha, nariz
+│   └── ui/
+└── export/          builds (fora do Git)
+```
+
+## Arte
+
+Feita à mão e digitalizada.
+
+1. Um manequim base com linhas de referência é impresso em folhas A4.
+2. Sabs e Hynak4 desenham as peças por cima.
+3. As folhas são escaneadas (1654×2339 px) e cortadas a 90%, sem redimensionar a arte.
+4. As peças são tratadas digitalmente, comprimidas em WebP transparente e entram no jogo **em tons de cinza**, para o shader aplicar cor e textura.
+
+**Canvas:** 1488×2104 px. É a folha escaneada (1654×2339 px) cortada a 90%, sem redimensionar a arte.
+
+**Ordem das camadas (de trás para frente):**
+
+1. Cabelo (trás)
+2. Corpo
+3. Orelha
+4. Cabelo (frente)
+5. Boca
+6. Nariz
+7. Olhos
+8. Sapato
+9. Inferior
+10. Superior
+11. Look completo (substitui os anteriores)
+12. Acessórios
+
+**Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
+
+Estilo visual e paleta: [A PREENCHER]
+
+## Salvamento e privacidade
+
+- O progresso é salvo no próprio aparelho, em JSON. Nada é enviado a servidores.
+- O jogo **não coleta dados** e não tem login.
+- Limpar os dados do site, usar aba anônima ou trocar de aparelho pode apagar o progresso.
+- Backup por exportação de arquivo (download no celular) ou código de save: [A CONFIRMAR]
+
+## Pontos de atenção
+
+- O WebP reduz o tamanho dos arquivos, mas na memória de vídeo cada camada de 1488×2104 ainda ocupa cerca de 12,5 MB. Por isso o jogo só carrega a peça quando ela é selecionada.
+- iOS exige Mac, Xcode e conta de desenvolvedor.
+- Problemas conhecidos: [A PREENCHER durante o desenvolvimento]
+
+## Processo de desenvolvimento
+
+Este projeto documenta o caminho, e não só o resultado.
+
+| Semana | Período | Foco | Registro |
+|---|---|---|---|
+| 1 | 20/12 a 26/12 | Planejamento e pré-produção | [A PREENCHER] |
+| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | [A PREENCHER] |
+| 3 | 03/01 a 09/01 | Montagem de looks | [A PREENCHER] |
+| 4 | 10/01 a 16/01 | Pedidos, coleções e CTF | [A PREENCHER] |
+| 5 | 17/01 a 23/01 | Fama, loja, foto e salvamento | [A PREENCHER] |
+| 6 | 24/01 a 30/01 | Testes, correções e entrega | [A PREENCHER] |
+
+Rascunhos, croquis, moodboards e devlog ficam em [`docs/processo/`](docs/processo/README.md).
+
+## Roadmap `[PROPOSTA]`
+
+- **v1:** o escopo da seção Funcionalidades.
+- **v1.5:** capa de revista editável, reações e efeitos sonoros e visuais.
+- **v2:** [A DEFINIR] (ex.: novos formatos de rosto e tons de pele, mais pedidos e coleções)
+
+## Equipe
+
+| Pessoa | Função | Links |
+|---|---|---|
+| GGM | Programação, arquitetura, interface e gestão | [A PREENCHER] |
+| Sabs | Direção de arte, roupas e coleções | [A PREENCHER] |
+| Hynak4 | Personagens, poses, olhos, bocas e expressões | [A PREENCHER] |
+| Gabs | Apoio de programação e interfaces | [A PREENCHER] |
+
+Projeto independente, feito por conta própria.
+
+## Feedback e contribuições
+
+Sugestões e bugs são bem-vindos, vindos de amigos e de comunidades de desenvolvimento de jogos. Canal: [A PREENCHER].
+
+## Licença
+
+- Código: [A DEFINIR]
+- Arte: [A DEFINIR]
+
+## Créditos e referências
+
+- Referências culturais e fontes de pesquisa: [A PREENCHER]
+- Fontes tipográficas, sons e músicas: [A PREENCHER]
+
+## Documentação
+
+Documentação para desenvolvedores em [`docs/`](docs/README.md).
