@@ -232,7 +232,7 @@ Projeto independente, feito por conta própria.
 ## Feedback e contribuições
 
 Sugestões, feedbacks e relatos de bugs são bem-vindos! Contribuições de amigos e de comunidades de desenvolvimento de jogos são igualmente valorizadas.
-Para entrar em contato, envie um e-mail para [studios.ggm.br@gmail.com](mailto:studios.ggm.br@gmail.com?subject=Feedback%20-%20Moda%20Mundi).
+Para entrar em contato, envie um e-mail para [studios.ggm.br@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=studios.ggm.br@gmail.com&su=Feedback%20-%20Moda%20Mundi).
 
 ## Licença
 
