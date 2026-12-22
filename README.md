@@ -4,6 +4,8 @@
 
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
+[Se você está trabalhando no projeto, clique aqui](docs/README.md)
+
 ![Capa do jogo](docs/img/capa.png) <!-- [A PREENCHER] -->
 
 ## Sobre
@@ -96,7 +98,8 @@ Captura do look, download em PNG e galeria dos looks salvos.
 
 **Se sobrar tempo**
 - Capa de revista editável: texto, cores, filtros e stickers
-- Reações ao vestir uma peça (💓 👍 😝 😄)
+- Compartilhamento com apps
+- Reações ao vestir uma peça em popup(💓 👍 😝 😄)
 - Efeitos sonoros e visuais
 
 **Fora do escopo**
@@ -133,7 +136,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 4. Para jogar: aperte F5.
 5. Para exportar para Web: `Projeto > Exportar > Web`. Teste servindo a pasta exportada por HTTP, sem abrir o `.html` direto.
 
-### Estrutura do repositório `[PROPOSTA]`
+### Estrutura do repositório
 
 ```
 /
@@ -160,7 +163,7 @@ Feita à mão e digitalizada.
 3. As folhas são escaneadas (1654×2339 px) e cortadas a 90%, sem redimensionar a arte.
 4. As peças são tratadas digitalmente, comprimidas em WebP transparente e entram no jogo **em tons de cinza**, para o shader aplicar cor e textura.
 
-**Canvas:** 1488×2104 px. É a folha escaneada (1654×2339 px) cortada a 90%, sem redimensionar a arte.
+**Canvas:** 1488×2104 px. É a folha A4 escaneada (1654×2339 px) cortada a 90%, sem redimensionar a arte.
 
 **Ordem das camadas (de trás para frente):**
 
@@ -177,7 +180,7 @@ Feita à mão e digitalizada.
 11. Look completo (substitui os anteriores)
 12. Acessórios
 
-**Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
+**Ferramentas:** Krita, paint.net, Epson scan, Canva e material de desenho físico.
 
 Estilo visual e paleta: [A PREENCHER]
 
@@ -219,16 +222,17 @@ Rascunhos, croquis, moodboards e devlog ficam em [`docs/processo/`](docs/process
 
 | Pessoa | Função | Links |
 |---|---|---|
-| GGM | Programação, arquitetura, interface e gestão | [A PREENCHER] |
+| GGM | Programação, arquitetura, interface e gestão | [LinkedIn](https://www.linkedin.com/in/otavioggm) |
 | Sabs | Direção de arte, roupas e coleções | [A PREENCHER] |
-| Hynak4 | Personagens, poses, olhos, bocas e expressões | [A PREENCHER] |
+| Hynak4 | Personagens, poses, olhos, bocas e expressões | [LinkedIn](https://www.linkedin.com/in/manoellymn/) |
 | Gabs | Apoio de programação e interfaces | [A PREENCHER] |
 
 Projeto independente, feito por conta própria.
 
 ## Feedback e contribuições
 
-Sugestões e bugs são bem-vindos, vindos de amigos e de comunidades de desenvolvimento de jogos. Canal: [A PREENCHER].
+Sugestões, feedbacks e relatos de bugs são bem-vindos! Contribuições de amigos e de comunidades de desenvolvimento de jogos são igualmente valorizadas.
+Para entrar em contato, envie um e-mail para [studios.ggm.br@gmail.com](mailto:studios.ggm.br@gmail.com?subject=Feedback%20-%20Moda%20Mundi).
 
 ## Licença
 
