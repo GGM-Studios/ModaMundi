@@ -21,9 +21,9 @@ Consequências: interface pensada para toque, sessões curtas, nenhum dado pesso
 ## Plataformas
 | Plataforma | Situação |
 |---|---|
-| Web (HTML5) | Principal **[DECIDIDO]** |
-| Android | Se der **[DECIDIDO]** |
-| iOS | Se der. Exige Mac, Xcode e conta de desenvolvedor **[DECIDIDO]** |
+| Web (HTML5) | Principal |
+| Android | Se der |
+| iOS | Se der. Exige Mac, Xcode e conta de desenvolvedor |
 
 ## Equipe
 | Pessoa | Responsabilidade |
@@ -47,6 +47,7 @@ Consequências: interface pensada para toque, sessões curtas, nenhum dado pesso
 
 **Se sobrar tempo**
 - Capa de revista editável: texto, cores, filtros e stickers.
+- Opção de compartilhamento via apps
 - Reações ao vestir (💓 👍 😝 😄).
 - Efeitos sonoros e visuais.
 
