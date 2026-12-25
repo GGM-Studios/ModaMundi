@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3]
 
-[ext_resource type="Script" path="res://src/screens/screen.gd" id="1"]
+[ext_resource type="Script" path="res://src/screens/options.gd" id="1"]
 
 [node name="Options" type="Control"]
 layout_mode = 3
@@ -24,6 +24,18 @@ theme_override_constants/separation = 16
 layout_mode = 2
 text = "SCREEN_OPTIONS"
 horizontal_alignment = 1
+
+[node name="PortugueseButton" type="Button" parent="Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+text = "LANGUAGE_PT"
+
+[node name="EnglishButton" type="Button" parent="Box"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+text = "LANGUAGE_EN"
 
 [node name="BackButton" type="Button" parent="Box"]
 custom_minimum_size = Vector2(240, 56)
