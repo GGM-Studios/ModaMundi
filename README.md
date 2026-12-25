@@ -6,7 +6,7 @@
 
 [Se você está trabalhando no projeto, clique aqui](docs/README.md)
 
-![Capa do jogo](docs/img/capa.png) <!-- [A PREENCHER] -->
+<!-- ![Capa do jogo](docs/img/capa.png) <!-- [A PREENCHER] -->
 
 ## Sobre
 
@@ -26,7 +26,7 @@ O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e 
 ## Status
 
 🚧 **Em preparação.** Desenvolvimento previsto de 20/12/2026 até a primeira semana de fevereiro de 2027 (6 semanas).
-
+<!--
 ## Jogue
 
 | Onde | Link |
@@ -35,6 +35,7 @@ O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e 
 | itch.io | [A PREENCHER] |
 | Android | [A PREENCHER] (se der) |
 | iOS | [A PREENCHER] (se der) |
+-->
 
 ## Como o jogo funciona
 
