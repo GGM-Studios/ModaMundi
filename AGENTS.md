@@ -10,7 +10,7 @@ Jogo 2D de moda (dress-up) para navegador, feito em Godot 4.8 com exportação W
 2. **Sem telemetria, login ou envio de dados.** O save é local.
 3. **Renderer Compatibility.** Não use recursos que não rodam em Web.
 4. **Texto de interface só via `tr()`** (CSV de traduções pt_BR e en). Sem string fixa na UI.
-5. **Não invente assets.** Sem arte, use placeholder (forma colorida) com o mesmo `ItemData`.
+5. **Não invente assets.** Sem arte, use placeholder (forma colorida, em cores suaves) com o mesmo `ItemData`.
 6. **Conteúdo cultural é sensível.** Não invente descrição, origem ou significado de peça. Use `[A PREENCHER]` e peça fonte.
 7. **Não adicione dependências ou addons** sem pedir.
 8. **Sem "forma".** O CTF do projeto é só **cor e textura**. Não crie opção de forma (formato de rosto, formato de peça) no ateliê, nos dados, no save ou na loja.
@@ -23,6 +23,20 @@ Jogo 2D de moda (dress-up) para navegador, feito em Godot 4.8 com exportação W
 - **Fama:** moeda. Compra peças, acessórios e, talvez, tons de pele na loja.
 
 Fluxo: Menu inicial → Menu (Jogar, Galeria, Opções, Sobre/Créditos) → Jogar (Livre, Pedidos).
+
+## Direção de arte e interface
+Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
+
+- **Estética artesanal.** Menus e elementos de interface são feitos de folhas de papel, materiais de arte e itens parecidos, como se tudo estivesse sobre uma bancada de trabalho. Evite interface digital lisa. Lista de materiais: `[A DEFINIR]`.
+- **Clima tranquilo.** Cores suaves. Sem cores fortes ou vibrantes em excesso, nem nos placeholders. Paleta: `[A DEFINIR]`.
+- **Sensação de obra de arte.** Criar o personagem e combinar roupas deve passar a sensação de criar uma pequena obra de arte. O manequim (ou personagem) montado fica sobre um papel com textura, uma tela ou algo parecido.
+- **Navegação como nos menus de The Binding of Isaac: Rebirth.** Tudo fica em uma única mesa de trabalho. Uma câmera se move sobre o plano da mesa, de seção em seção (menu inicial, menu, jogar, galeria, opções, sobre/créditos, ateliê). Não há troca de tela por corte. Implementação em Convenções.
+- **Layout do ateliê:**
+  - Manequim centralizado.
+  - Esquerda: opções de edição do corpo, só no modo Livre.
+  - Direita: roupas, nos dois modos, apresentadas como notas de um fichário (ou algo do gênero).
+  - Detalhes do fichário (abas, argolas, divisão por coleção ou tipo de peça): `[A DEFINIR]`.
+- Orientação da tela no celular (retrato ou paisagem), já que o ateliê tem painéis nos dois lados: `[A DEFINIR]`.
 
 ## Coleções
 6 coleções, 6 a 8 peças cada: América do Norte, América Latina, Norte da África, Sul da África, Ásia, Oceânia. O jogo deve funcionar com qualquer número de coleções completas (dados vêm de `ItemData`).
@@ -50,7 +64,8 @@ Fluxo: Menu inicial → Menu (Jogar, Galeria, Opções, Sobre/Créditos) → Jog
 
 ## Convenções
 - Código e identificadores em inglês. Textos de jogo em chaves traduzíveis.
-- Uma cena por tela. Um script `Main` (ou autoload) troca de cena.
+- A interface é uma única mesa de trabalho: uma cena (`Desk`) com uma `Camera2D` que se move entre as seções. Cada seção é uma subcena instanciada na mesa. Um script `Main` (ou autoload) controla a câmera e o estado do jogo. `[PROPOSTA]`
+- Seção não carrega arte pesada ao entrar: peças só quando selecionadas (ver Memória).
 - Mudanças pequenas e testáveis. Teste no navegador e no celular antes de dar por pronto.
 
 ## Sprints
@@ -58,7 +73,7 @@ Fluxo: Menu inicial → Menu (Jogar, Galeria, Opções, Sobre/Créditos) → Jog
 
 ## Prioridade
 1. Um pedido completo com peças placeholder, fama, desbloqueio e save, rodando em Web.
-2. Ateliê (cor e textura), personagem e pedidos.
+2. Ateliê (cor e textura) com o layout de Direção de arte e interface, personagem e pedidos.
 3. Coleções reais e loja.
 4. Foto, galeria e capa de revista simples.
 5. Se sobrar tempo: capa editável, reações (💓 👍 😝 😄), efeitos sonoros e visuais.
@@ -67,14 +82,4 @@ Fluxo: Menu inicial → Menu (Jogar, Galeria, Opções, Sobre/Créditos) → Jog
 Telemetria, login, ranking e nota, forma (formato de rosto ou de peça), gerador procedural de pedidos.
 
 ## Pendências (não invente)
-Nome final, licenças, paleta e estilo, nomes de arquivo, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.
-
-## Como ajudar a equipe (nível iniciante)
-A pessoa que pede ajuda tem pouca experiência com desenvolvimento de projetos. Sempre:
-- Explique **onde** fazer cada passo (programa, janela, pasta) e **como**, um passo por vez, sem presumir conhecimento prévio.
-- Para criar, apagar, renomear ou mover arquivos, ensine pelo **Explorador de Arquivos**, VS Code ou Bloco de Notas. Não use comandos para isso.
-- Use terminal só quando não houver opção gráfica. Diga qual terminal (PowerShell, Git Bash ou CMD), como abrir na pasta certa, o que deve aparecer se der certo e o que fazer se der erro.
-- Use os nomes dos menus do Godot em português.
-- Avise antes de qualquer passo que apague algo.
-
-Passo a passo para rodar o jogo: `docs/como-rodar.md`.
+Nome final, licenças, paleta de cores suaves, lista de materiais e estilo da interface, como a arte da interface será feita e entrará no jogo, detalhes do fichário, orientação da tela no celular, nomes de arquivo, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.

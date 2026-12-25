@@ -10,7 +10,7 @@
 
 ## Sobre
 
-**Moda Mundi** é um jogo indie de moda no estilo *dress-up*, feito para ser leve, rápido e visual, principalmente no celular. O jogador monta looks misturando peças de seis coleções inspiradas em culturas de diferentes regiões, e experimenta **cor, textura e forma**.
+**Moda Mundi** é um jogo indie de moda no estilo *dress-up*, feito para ser leve, rápido e visual, principalmente no celular. O jogador monta looks misturando peças de seis coleções inspiradas em culturas de diferentes regiões, e experimenta **cor e textura**, num visual artesanal e tranquilo.
 
 O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e de design de moda.
 
@@ -21,6 +21,8 @@ O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e 
 - Sem notas, rankings ou avaliação dos looks. Os pedidos têm checklist objetivo: cumpriu ou não cumpriu.
 - Liberdade criativa em primeiro lugar.
 - Diversidade cultural com contextualização e respeito.
+- Clima tranquilo: cores suaves, sem cores fortes ou vibrantes em excesso.
+- Estética artesanal: montar um look deve passar a sensação de criar uma pequena obra de arte.
 - As estrelas (douradas e azuis) são apenas o ícone de que há um pedido naquela região. Não são nota.
 
 ## Status
@@ -65,10 +67,17 @@ Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateli�
 - A graça está em misturar peças de culturas, cores e padrões diferentes.
 
 ### Fama e loja
-**Fama** é a moeda do jogo. Com ela o jogador compra na loja novas peças, acessórios e, possivelmente, formatos de rosto e tons de pele.
+**Fama** é a moeda do jogo. Com ela o jogador compra na loja novas peças, acessórios e, possivelmente, tons de pele.
 
 ### Ateliê
-Montagem do look com **Cor, Textura e Forma (CTF)**. O contexto cultural de cada peça aparece no jogo, possivelmente dentro do ateliê.
+Montagem do look com **cor e textura**. O contexto cultural de cada peça aparece no jogo, possivelmente dentro do ateliê.
+
+- O manequim fica centralizado, sobre um papel com textura ou uma tela.
+- À esquerda ficam as opções de edição do corpo (só no modo Livre).
+- À direita ficam as roupas (nos dois modos), apresentadas como notas de um fichário ou algo do gênero.
+
+### Visual e navegação
+A interface é uma mesa de trabalho artesanal: menus e elementos são folhas, materiais de arte e itens parecidos. A navegação lembra a dos menus de *The Binding of Isaac: Rebirth*: tudo fica em uma única mesa e uma câmera se move de seção em seção.
 
 ### Foto e galeria
 Captura do look, download em PNG e galeria dos looks salvos.
@@ -89,7 +98,8 @@ Captura do look, download em PNG e galeria dos looks salvos.
 **Versão 1**
 - Modo livre e modo pedidos
 - Montagem de personagem (modo livre)
-- Montagem de look por cor, textura e forma
+- Montagem de look por cor e textura
+- Interface artesanal em uma única mesa, com navegação por câmera
 - 6 coleções, com contexto cultural
 - Pedidos com checklist, fama e loja
 - Foto com download de PNG, galeria e capa de revista opcional (nos dois modos)
@@ -99,12 +109,12 @@ Captura do look, download em PNG e galeria dos looks salvos.
 
 **Se sobrar tempo**
 - Capa de revista editável: texto, cores, filtros e stickers
-- Compartilhamento com apps
-- Reações ao vestir uma peça em popup(💓 👍 😝 😄)
+- Reações ao vestir uma peça (💓 👍 😝 😄)
 - Efeitos sonoros e visuais
 
 **Fora do escopo**
 - Telemetria
+- Forma (formato de rosto ou de peça)
 - Cadastro e login
 - Notas, rankings e avaliação
 
@@ -124,6 +134,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 - **Exportação:** Web (HTML5), Android e iOS (se der)
 - **Hospedagem:** Vercel ou Cloudflare, e itch.io
 - **Renderer:** Compatibility (necessário para Web) `[A CONFIRMAR]`
+- **Navegação:** uma cena de mesa com `Camera2D` que se move entre seções `[PROPOSTA]`
 - **Salvamento:** JSON em `user://` (IndexedDB no navegador)
 - **Cor e textura:** shader sobre peças em tons de cinza `[A CONFIRMAR]`
 - **Dados das peças:** `ItemData` (Resource do Godot) `[A CONFIRMAR]`
@@ -137,7 +148,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 4. Para jogar: aperte F5.
 5. Para exportar para Web: `Projeto > Exportar > Web`. Teste servindo a pasta exportada por HTTP, sem abrir o `.html` direto.
 
-### Estrutura do repositório
+### Estrutura do repositório `[PROPOSTA]`
 
 ```
 /
@@ -164,7 +175,7 @@ Feita à mão e digitalizada.
 3. As folhas são escaneadas (1654×2339 px) e cortadas a 90%, sem redimensionar a arte.
 4. As peças são tratadas digitalmente, comprimidas em WebP transparente e entram no jogo **em tons de cinza**, para o shader aplicar cor e textura.
 
-**Canvas:** 1488×2104 px. É a folha A4 escaneada (1654×2339 px) cortada a 90%, sem redimensionar a arte.
+**Canvas:** 1488×2104 px. É a folha escaneada (1654×2339 px) cortada a 90%, sem redimensionar a arte.
 
 **Ordem das camadas (de trás para frente):**
 
@@ -181,9 +192,9 @@ Feita à mão e digitalizada.
 11. Look completo (substitui os anteriores)
 12. Acessórios
 
-**Ferramentas:** Krita, paint.net, Epson scan, Canva e material de desenho físico.
+**Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
 
-Estilo visual e paleta: [A PREENCHER]
+Estilo visual: artesanal, clima tranquilo, cores suaves. Paleta: [A PREENCHER]
 
 ## Salvamento e privacidade
 
@@ -217,23 +228,22 @@ Rascunhos, croquis, moodboards e devlog ficam em [`docs/processo/`](docs/process
 
 - **v1:** o escopo da seção Funcionalidades.
 - **v1.5:** capa de revista editável, reações e efeitos sonoros e visuais.
-- **v2:** [A DEFINIR] (ex.: novos formatos de rosto e tons de pele, mais pedidos e coleções)
+- **v2:** [A DEFINIR] (ex.: novos tons de pele, mais pedidos e coleções)
 
 ## Equipe
 
 | Pessoa | Função | Links |
 |---|---|---|
-| GGM | Programação, arquitetura, interface e gestão | [LinkedIn](https://www.linkedin.com/in/otavioggm) |
+| GGM | Programação, arquitetura, interface e gestão | [A PREENCHER] |
 | Sabs | Direção de arte, roupas e coleções | [A PREENCHER] |
-| Hynak4 | Personagens, poses, olhos, bocas e expressões | [LinkedIn](https://www.linkedin.com/in/manoellymn/) |
+| Hynak4 | Personagens, poses, olhos, bocas e expressões | [A PREENCHER] |
 | Gabs | Apoio de programação e interfaces | [A PREENCHER] |
 
 Projeto independente, feito por conta própria.
 
 ## Feedback e contribuições
 
-Sugestões, feedbacks e relatos de bugs são bem-vindos! Contribuições de amigos e de comunidades de desenvolvimento de jogos são igualmente valorizadas.
-Para entrar em contato, envie um e-mail para [studios.ggm.br@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=studios.ggm.br@gmail.com&su=Feedback%20-%20Moda%20Mundi).
+Sugestões e bugs são bem-vindos, vindos de amigos e de comunidades de desenvolvimento de jogos. Canal: [A PREENCHER].
 
 ## Licença
 
