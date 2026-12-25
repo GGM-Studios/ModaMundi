@@ -1,6 +1,6 @@
 # 02 · Game design
 
-## Fluxo das telas **[DECIDIDO]**
+## Fluxo das telas
 
 ```mermaid
 flowchart TD
@@ -11,6 +11,7 @@ flowchart TD
   B --> S[Sobre e créditos]
   C --> L[Modo livre]
   C --> P[Modo pedidos]
+  C --> LJ[Loja]
   L --> M[Montar personagem] --> AT[Ateliê] --> F[Foto] --> CRL[Capa de revista opcional]
   P --> D[Diálogo com o cliente] --> AT2[Ateliê] --> E[Entregar look] --> FA[Receber fama] --> CR[Capa de revista opcional]
   FA --> LJ[Loja]
@@ -74,7 +75,3 @@ Tela principal de montagem do look.
 6. Oceânia
 
 Cada uma com 6 a 8 peças, apresentada por botão com nome ou ícone da região.
-
-## Extras (se sobrar tempo)
-- Reações curtas (💓 👍 😝 😄) ao vestir uma peça. Devem ser simples e não funcionar como avaliação.
-- Efeitos sonoros e visuais.
