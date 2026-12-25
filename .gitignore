@@ -29,3 +29,6 @@ desktop.ini
 *.tmp
 *~
 .idea/
+
+# Prompts e anotações de IA
+ai_prompts/
