@@ -16,27 +16,34 @@ Jogo 2D de moda (dress-up) para navegador, feito em Godot 4.8 com exportação W
 8. **Sem "forma".** O CTF do projeto é só **cor e textura**. Não crie opção de forma (formato de rosto, formato de peça) no ateliê, nos dados, no save ou na loja.
 
 ## Modos
-- **Livre:** monta personagem (cor, olhos, boca, orelhas etc.), ateliê, foto, capa de revista opcional.
-- **Pedidos:** diálogo com cliente, ateliê, entrega, fama, capa de revista opcional.
-  - 6 pedidos principais (um por região). Pedidos secundários liberam depois.
-  - Checklist por: coleção, tipo de peça, cor, textura.
-- **Fama:** moeda. Compra peças, acessórios e, talvez, tons de pele na loja.
+- **Livre:** monta personagem (cor, olhos, boca, orelhas etc.), ateliê, foto e galeria.
+- **Pedidos:** diálogo com cliente no balcão, ateliê, entrega, fama (com atalho direto para a Loja e opção de foto).
+- **Loja:** acessível tanto pelo menu **Jogar** quanto após ganhar fama em um pedido. Usa **fama** para comprar novas peças, acessórios e, possivelmente, tons de pele.
+- **Fama:** moeda ganha ao concluir pedidos, usada na Loja.
 
-Fluxo: Menu inicial → Menu (Jogar, Galeria, Opções, Sobre/Créditos) → Jogar (Livre, Pedidos).
+Fluxo: Menu inicial → Menu (Jogar, Galeria, Opções, Sobre/Créditos) → Jogar (Modo livre, Pedidos, Loja).
 
 ## Direção de arte e interface
 Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 
-- **Estética artesanal.** Menus e elementos de interface são feitos de folhas de papel, materiais de arte e itens parecidos, como se tudo estivesse sobre uma bancada de trabalho. Evite interface digital lisa. Lista de materiais: `[A DEFINIR]`.
-- **Clima tranquilo.** Cores suaves. Sem cores fortes ou vibrantes em excesso, nem nos placeholders. Paleta: `[A DEFINIR]`.
+- **Estética artesanal.** Menus e elementos de interface são feitos de folhas de papel, materiais de arte e itens parecidos, como se tudo estivesse sobre uma bancada de trabalho. Evite interface digital lisa. Lista de materiais: papel cartão envelhecido, papel kraft, tinta nanquim/sépia, lacre de cera, madeira de carvalho, latão, recortes fotográficos e pintura em aquarela.
+- **Clima tranquilo.** Cores suaves. Sem cores fortes ou vibrantes em excesso, nem nos placeholders. Paleta: Tons de bege (`#F2E8D5`, `#D5C2A5`), marrons (`#7D5333`, `#463020`, `#382E28`), verde oliva (`#6F7D5C`) e vermelho terracota (`#B8523B`, `#C97A63`).
 - **Sensação de obra de arte.** Criar o personagem e combinar roupas deve passar a sensação de criar uma pequena obra de arte. O manequim (ou personagem) montado fica sobre um papel com textura, uma tela ou algo parecido.
-- **Navegação como nos menus de The Binding of Isaac: Rebirth.** Tudo fica em uma única mesa de trabalho. Uma câmera se move sobre o plano da mesa, de seção em seção (menu inicial, menu, jogar, galeria, opções, sobre/créditos, ateliê). Não há troca de tela por corte. Implementação em Convenções.
+
+- **Navegação de Menus vs. Gameplay:**
+  - **Menus (estilo *The Binding of Isaac: Rebirth*):** Tela inicial, Menu, Jogar (Modo livre, Pedidos, Loja), Galeria, Opções e Sobre/Créditos ficam em uma única cena de mesa de trabalho, onde uma `Camera2D` desliza de seção em seção sem troca por corte.
+  - **Cenas de Gameplay:** Ao entrar em **Modo livre**, **Pedidos** ou **Loja**, o jogo carrega uma cena dedicada com ambientação própria (diferente da mesa dos menus), mantendo a lógica visual tátil.
+- **Fluxo de Câmera em Pedidos (Balcão):**
+  - O modo **Pedidos** é o único momento em que a câmera sai da visão superior da bancada de trabalho.
+  - Ao iniciar o pedido, a câmera foca no **cliente atrás de um balcão** (visão frontal/de atendimento) exibindo as linhas de diálogo e requisitos.
+  - Após receber o pedido, a câmera volta para a visão da bancada de trabalho do ateliê para a montagem do look.
+
 - **Layout do ateliê:**
   - Manequim centralizado.
-  - Esquerda: opções de edição do corpo, só no modo Livre.
-  - Direita: roupas, nos dois modos, apresentadas como notas de um fichário (ou algo do gênero).
+  - Esquerda: opções de edição do corpo, só no modo Livre. Personalizar cores, como o tom da pele deve possuir o seletor de cores em formato de uma godê de aquarela. Diferentes tipos de olhos, narizes, bocas e afim devem ser representados num fichário ou livro.
+  - Direita: roupas, nos dois modos, apresentadas como notas de um fichário de fotos, onde cada peça se encontra numa fotografia polaroid dentro do álbum e as divisões entre tipos de roupa e regiões, separadas por post-its e marcadores de página do fichário.
   - Detalhes do fichário (abas, argolas, divisão por coleção ou tipo de peça): `[A DEFINIR]`.
-- Orientação da tela no celular (retrato ou paisagem), já que o ateliê tem painéis nos dois lados: `[A DEFINIR]`.
+- Orientação da tela no celular: paisagem.
 
 ## Coleções
 6 coleções, 6 a 8 peças cada: América do Norte, América Latina, Norte da África, Sul da África, Ásia, Oceânia. O jogo deve funcionar com qualquer número de coleções completas (dados vêm de `ItemData`).
@@ -45,7 +52,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - Peças desenhadas à mão, escaneadas, **em tons de cinza**. Cor e textura entram por shader.
 - Canvas: 1488×2104 px, fundo transparente. É a folha escaneada (1654×2339) cortada a 90%, sem redimensionar. Todas as peças no mesmo canvas, posição (0,0). Sem ajuste por peça.
 - Formato: WebP transparente.
-- Ordem das camadas, de trás para frente: cabelo trás, corpo, orelha, cabelo frente, boca, nariz, olhos, sapato, inferior, superior, look completo (substitui inferior e superior), acessórios.
+- Ordem das camadas, de trás para frente: cabelo trás, corpo, orelha, cabelo frente, boca, nariz, olhos, sapato, inferior, superior, look completo (opção que substitui inferior e superior exibindo uma combinação predeterminada e editável), acessórios.
 - **Memória:** WebP reduz arquivo, mas cada camada ainda vale cerca de 12,5 MB de VRAM. Carregue a peça só quando for selecionada, mais os ícones. Nunca carregue todas.
 - Pastas: `assets/pieces/<regiao>/<tipo>/`. Nomes: `[A DEFINIR]`.
 
@@ -57,14 +64,15 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - JSON em `user://` (IndexedDB na Web). Campo `versao` obrigatório.
 - Guarda: fama, peças desbloqueadas, pedidos feitos, looks (listas de IDs com cor e textura, nunca imagem) e opções.
 - Salvar ao concluir pedido e ao comprar. Não só ao sair.
-- Backup por arquivo ou código: `[A CONFIRMAR]`.
+- No navegador, deve haver backup por arquivo ou código: `[A CONFIRMAR]`.
+- No mobile, deve haver backup por arquivo ou código: `[A CONFIRMAR]`.
 
 ## Estrutura
 `src/` cenas e scripts · `data/` ItemData, pedidos, textos · `assets/` arte · `docs/` documentação para devs (comece por `docs/README.md`) · `export/` builds (fora do Git). `[PROPOSTA]`
 
 ## Convenções
 - Código e identificadores em inglês. Textos de jogo em chaves traduzíveis.
-- A interface é uma única mesa de trabalho: uma cena (`Desk`) com uma `Camera2D` que se move entre as seções. Cada seção é uma subcena instanciada na mesa. Um script `Main` (ou autoload) controla a câmera e o estado do jogo. `[PROPOSTA]`
+- **Arquitetura de Cenas:** Os menus operam em uma cena única (`Desk`) com `Camera2D` navegando entre subcenas. Ao iniciar o gameplay (**Modo livre**, **Pedidos** ou **Loja**), o gerenciador (`Main` ou autoload) faz a transição para a cena correspondente de jogo (Ateliê/Balcão ou Loja).
 - Seção não carrega arte pesada ao entrar: peças só quando selecionadas (ver Memória).
 - Mudanças pequenas e testáveis. Teste no navegador e no celular antes de dar por pronto.
 
@@ -75,11 +83,11 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 1. Um pedido completo com peças placeholder, fama, desbloqueio e save, rodando em Web.
 2. Ateliê (cor e textura) com o layout de Direção de arte e interface, personagem e pedidos.
 3. Coleções reais e loja.
-4. Foto, galeria e capa de revista simples.
-5. Se sobrar tempo: capa editável, reações (💓 👍 😝 😄), efeitos sonoros e visuais.
+4. Foto (download PNG) e galeria.
+5. **Se sobrar tempo:** capa de revista editável e opcional (o jogador pode salvar o look na galeria sem passar por ela), reações (💓 👍 😝 😄), efeitos sonoros e visuais.
 
 ## Fora do escopo
 Telemetria, login, ranking e nota, forma (formato de rosto ou de peça), gerador procedural de pedidos.
 
 ## Pendências (não invente)
-Nome final, licenças, paleta de cores suaves, lista de materiais e estilo da interface, como a arte da interface será feita e entrará no jogo, detalhes do fichário, orientação da tela no celular, nomes de arquivo, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.
+Nome final, licenças, como a arte da interface será feita e entrará no jogo, detalhes do fichário, nomes de arquivo, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.

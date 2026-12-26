@@ -50,16 +50,17 @@ flowchart TD
   B --> S[Sobre e créditos]
   C --> L[Modo livre]
   C --> P[Modo pedidos]
-  L --> M[Montar personagem] --> AT[Ateliê] --> F[Foto] --> CRL[Capa de revista opcional]
-  P --> D[Diálogo com o cliente] --> AT2[Ateliê] --> E[Entregar look] --> FA[Receber fama] --> CR[Capa de revista opcional]
-  FA --> LJ[Loja]
+  C --> LJ[Loja]
+  L --> M[Montar personagem] --> AT[Ateliê] --> F[Foto e Galeria]
+  P --> D[Diálogo com o cliente] --> AT2[Ateliê] --> E[Entregar look] --> FA[Receber fama]
+  FA --> LJ
 ```
 
 ### Modo livre
-Sem objetivos. O jogador monta o personagem (cor, olhos, boca, orelhas e mais), veste o look no ateliê, tira a foto e, se quiser, monta uma capa de revista.
+Sem objetivos. O jogador monta o personagem (cor, olhos, boca, orelhas e mais), veste o look no ateliê, tira a foto e salva na galeria.
 
 ### Modo pedidos
-Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateliê, entrega e recebe **fama**.
+Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateliê, entrega e recebe **fama** (com opção de fotografar o look e acessar a loja em seguida).
 
 - **6 pedidos principais** (estrela dourada), um por região.
 - **Pedidos secundários** (estrela azul), liberados depois dos principais.
@@ -77,7 +78,12 @@ Montagem do look com **cor e textura**. O contexto cultural de cada peça aparec
 - À direita ficam as roupas (nos dois modos), apresentadas como notas de um fichário ou algo do gênero.
 
 ### Visual e navegação
-A interface é uma mesa de trabalho artesanal: menus e elementos são folhas, materiais de arte e itens parecidos. A navegação lembra a dos menus de *The Binding of Isaac: Rebirth*: tudo fica em uma única mesa e uma câmera se move de seção em seção.
+Os menus iniciais ficam em uma única mesa de trabalho artesanal, onde folhas, documentos e materiais de arte estão espalhados. A navegação entre eles lembra a de *The Binding of Isaac: Rebirth*: uma câmera se move suavemente de seção em seção (Tela inicial, Menu, Jogar, Galeria, Opções e Sobre/Créditos).
+
+Ao iniciar uma atividade (**Modo livre**, **Pedidos** ou **Loja**), o jogo transiciona para uma nova cena com ambientação própria:
+- **Ateliê (Modo livre e Pedidos):** mantém a estrutura de bancada com ambientação renovada (manequim centralizado, opções da personagem à esquerda e fichário de roupas à direita).
+- **Balcão de Pedidos:** no início do modo Pedidos, a câmera sai da bancada de trabalho para mostrar o cliente atrás de um balcão, apresentando seu pedido por meio de linhas de diálogo. Assim que o pedido é aceito, a câmera retorna à bancada para o jogador montar o look.
+
 
 ### Foto e galeria
 Captura do look, download em PNG e galeria dos looks salvos.
@@ -99,18 +105,19 @@ Captura do look, download em PNG e galeria dos looks salvos.
 - Modo livre e modo pedidos
 - Montagem de personagem (modo livre)
 - Montagem de look por cor e textura
-- Interface artesanal em uma única mesa, com navegação por câmera
+- Menus artesanais em mesa única com câmera e cenas dedicadas para ateliê, balcão e loja
 - 6 coleções, com contexto cultural
 - Pedidos com checklist, fama e loja
-- Foto com download de PNG, galeria e capa de revista opcional (nos dois modos)
+- Foto com download de PNG e galeria
 - Salvamento local, sem login
 - Português e inglês
 - Web, e Android/iOS se der
 
 **Se sobrar tempo**
-- Capa de revista editável: texto, cores, filtros e stickers
+- **Capa de revista (opcional):** recurso extra para decorar a foto final (texto, cores, filtros e stickers). Não é obrigatória para concluir o look — o jogador pode tirar a foto e salvar direto na galeria sem criar uma capa.
 - Reações ao vestir uma peça (💓 👍 😝 😄)
 - Efeitos sonoros e visuais
+
 
 **Fora do escopo**
 - Telemetria
@@ -133,10 +140,10 @@ Navegadores e aparelhos testados: [A PREENCHER].
 - **Engine:** Godot 4.8
 - **Exportação:** Web (HTML5), Android e iOS (se der)
 - **Hospedagem:** Vercel ou Cloudflare, e itch.io
-- **Renderer:** Compatibility (necessário para Web) `[A CONFIRMAR]`
-- **Navegação:** uma cena de mesa com `Camera2D` que se move entre seções `[PROPOSTA]`
+- **Renderer:** Compatibility (necessário para Web)
+- **Navegação:** cena de mesa (`Desk`) com `Camera2D` para os menus iniciais, transitando para cenas dedicadas de gameplay (Ateliê/Balcão e Loja).
 - **Salvamento:** JSON em `user://` (IndexedDB no navegador)
-- **Cor e textura:** shader sobre peças em tons de cinza `[A CONFIRMAR]`
+- **Cor e textura:** shader sobre peças em tons de cinza
 - **Dados das peças:** `ItemData` (Resource do Godot) `[A CONFIRMAR]`
 - **Dependências e plugins:** [A PREENCHER]
 
@@ -189,12 +196,12 @@ Feita à mão e digitalizada.
 8. Sapato
 9. Inferior
 10. Superior
-11. Look completo (substitui os anteriores)
+11. Look completo (opção que substitui inferior e superior exibindo uma combinação predeterminada e editável)
 12. Acessórios
 
 **Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
 
-Estilo visual: artesanal, clima tranquilo, cores suaves. Paleta: [A PREENCHER]
+Estilo visual: artesanal, clima tranquilo, cores suaves. Paleta: Tons de bege (`#F2E8D5`, `#D5C2A5`), marrons (`#7D5333`, `#463020`, `#382E28`), verde oliva (`#6F7D5C`) e vermelho terracota (`#B8523B`, `#C97A63`).
 
 ## Salvamento e privacidade
 
@@ -228,7 +235,7 @@ Rascunhos, croquis, moodboards e devlog ficam em [`docs/processo/`](docs/process
 
 - **v1:** o escopo da seção Funcionalidades.
 - **v1.5:** capa de revista editável, reações e efeitos sonoros e visuais.
-- **v2:** [A DEFINIR] (ex.: novos tons de pele, mais pedidos e coleções)
+- **v2:** `[A DEFINIR]` (ex.: novos tons de pele, mais pedidos e coleções)
 
 ## Equipe
 
