@@ -7,7 +7,6 @@
 [ext_resource type="PackedScene" uid="uid://bdl3xlsnnw6ds" path="res://src/desk/sections/gallery.tscn" id="5"]
 [ext_resource type="PackedScene" path="res://src/desk/sections/options.tscn" id="6"]
 [ext_resource type="PackedScene" uid="uid://bumofsb61qrp6" path="res://src/desk/sections/about.tscn" id="7"]
-[ext_resource type="Script" uid="uid://bh0oar2akgalt" path="res://src/desk/desk_section.gd" id="7_fr307"]
 
 [node name="Desk" type="Node2D" unique_id=1819646192]
 script = ExtResource("1")
@@ -36,9 +35,8 @@ position = Vector2(1897, 494)
 [node name="Gallery" parent="Sections" unique_id=943301609 instance=ExtResource("5")]
 position = Vector2(-446, 186)
 
-[node name="Options" parent="Sections" unique_id=1035735072 instance=ExtResource("6")]
-position = Vector2(-494, -814)
-script = ExtResource("7_fr307")
+[node name="Options" parent="Sections" unique_id=178734075 instance=ExtResource("6")]
+position = Vector2(-436, -769)
 
 [node name="About" parent="Sections" unique_id=1833799705 instance=ExtResource("7")]
 position = Vector2(2252, -379)

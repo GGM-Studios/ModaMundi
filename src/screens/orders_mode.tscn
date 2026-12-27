@@ -1,15 +1,17 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3 uid="uid://stuyrbam0vmt"]
 
-[ext_resource type="Script" path="res://src/screens/screen.gd" id="1"]
+[ext_resource type="Script" uid="uid://dte5d4ewmx7d1" path="res://src/screens/screen.gd" id="1"]
 
-[node name="OrdersMode" type="Control"]
+[node name="OrdersMode" type="Control" unique_id=1421159066]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1")
 
-[node name="Box" type="VBoxContainer" parent="."]
+[node name="Box" type="VBoxContainer" parent="." unique_id=944001778]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -20,13 +22,13 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 16
 
-[node name="Title" type="Label" parent="Box"]
+[node name="Title" type="Label" parent="Box" unique_id=1527026571]
 layout_mode = 2
 text = "SCREEN_ORDERS_MODE"
 horizontal_alignment = 1
 
-[node name="BackButton" type="Button" parent="Box"]
+[node name="BackButton" type="Button" parent="Box" unique_id=583171138]
 custom_minimum_size = Vector2(240, 56)
 layout_mode = 2
-text = "BACK"
+text = "UI_COMMON_BACK"
 metadata/target = &"back"
