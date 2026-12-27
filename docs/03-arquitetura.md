@@ -1,33 +1,40 @@
 # 03 · Arquitetura
 
-Tudo aqui é **[PROPOSTA]** até a primeira semana de protótipo confirmar.
+Tudo aqui é **[PROPOSTA]** até a primeira semana de protótipo confirmar, exceto o que estiver marcado como **[DECIDIDO]**.
 
 ## Princípios
 - **Orientado a dados:** peças e pedidos são `Resource`. Adicionar uma peça não exige código.
-- **Uma cena por tela.** Navegação por um roteador central.
+- **Menus em cena única, gameplay em cenas dedicadas.** `src/main.gd` faz a troca. **[DECIDIDO]**
 - **Interface não conhece o save.** Ela fala com `GameState`.
 - **Carregar sob demanda.** Textura de peça só é carregada quando selecionada.
 
-## Cenas
+## Cenas e navegação
+
+### Menus [DECIDIDO]
+`src/desk/desk.tscn`: mesa única com `Camera2D`. Seções: inicial, menu, jogar, galeria, opções e sobre/créditos. Cada uma é uma subcena em `src/desk/sections/`, baseada em `desk_section.tscn`. A posição na mesa é definida em `desk.tscn`.
+
+### Gameplay
+Cenas dedicadas em `src/screens/`, que pedem navegação pelo sinal `navigate`.
+
+| Cena | Função |
+|---|---|
+| `free_mode` | Modo livre |
+| `orders_mode` | Pedidos |
+| `shop` | Loja (placeholder) |
+
+### Planejadas [PROPOSTA]
 | Cena | Função |
 |---|---|
 | `Boot` | Carregamento inicial e idioma |
-| `MainMenu` | Jogar, Galeria, Opções, Sobre e créditos |
-| `ModeSelect` | Modo livre ou pedidos |
 | `CharacterCreator` | Monta personagem (modo livre) |
-| `ClientDialogue` | Diálogo do pedido |
-| `Atelier` | Montagem do look (cena central) |
-| `Shop` | Loja com fama |
+| `ClientDialogue` | Diálogo do pedido no balcão |
+| `Atelier` | Montagem do look |
 | `Photo` | Captura e download |
 | `Cover` | Capa de revista opcional |
-| `Gallery` | Looks guardados |
-| `Options` | Idioma, som |
-| `Credits` | Sobre e créditos |
 
 ## Autoloads (singletons)
 | Nome | Responsabilidade |
 |---|---|
-| `SceneRouter` | Troca de cena |
 | `GameState` | Fama, peças desbloqueadas, pedidos feitos, look atual |
 | `SaveManager` | Ler e gravar JSON ([04](04-dados-e-save.md)) |
 | `Catalog` | Carrega `ItemData` e `OrderData` |
@@ -38,7 +45,7 @@ O look é um dicionário: camada → escolha.
 
 ```
 look = {
-  "superior": { "item_id": "asia_top_01", "cor": "#C2412F", "textura": "tex_01", "forma": 0 },
+  "superior": { "item_id": "asia_top_01", "cor": "#B8523B", "textura": "tex_01" },
   "inferior": { ... }
 }
 ```
@@ -92,5 +99,5 @@ Pontos de atenção:
 ## Interface para toque
 - Alvos de toque grandes (a partir de cerca de 44 px).
 - Use nós `Control` e âncoras. Teste vários tamanhos de tela.
-- Stretch mode `canvas_items`, aspecto `expand`. **[PROPOSTA]**
-- Orientação principal (retrato ou paisagem): **[A DEFINIR]**.
+- Resolução base 1280×720, stretch mode `canvas_items`, aspecto `expand`. **[PROPOSTA]**
+- Orientação no celular: paisagem. **[DECIDIDO]**

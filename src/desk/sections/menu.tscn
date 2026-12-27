@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://src/desk/desk_section.tscn" id="1"]
+
+[node name="Menu" instance=ExtResource("1")]
+id = &"menu"
+title_key = "DESK_MENU"
+links = Array[StringName]([&"play", &"gallery", &"options", &"about"])
+modes = Array[StringName]([])
+back_to = &"title"

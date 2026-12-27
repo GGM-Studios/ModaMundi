@@ -30,7 +30,7 @@ joypads/ignore_joypad_on_unfocused_application=true
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://data/ui.en.translation", "res://data/ui.pt_BR.translation")
+locale/translations=PackedStringArray("res://data/desk_translations.en.translation", "res://data/desk_translations.pt_BR.translation")
 
 [physics]
 

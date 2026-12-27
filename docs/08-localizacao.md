@@ -4,7 +4,7 @@ Idiomas: **português (pt_BR) primeiro, inglês (en) depois** **[DECIDIDO]**.
 
 ## Regras
 - Todo texto de interface usa `tr("CHAVE")`. Nenhum texto fixo no código ou nas cenas.
-- Traduções em CSV, importadas pelo Godot. `data/i18n/textos.csv` **[PROPOSTA]**.
+- Traduções em CSV, importadas pelo Godot. Menus: `data/desk_translations.csv`. Local das demais: `data/i18n/textos.csv` **[PROPOSTA]**.
 - Idioma padrão: pt_BR. Opção de trocar em `Options`. O idioma escolhido entra no save.
 - **Sem texto dentro das imagens.** Texto na arte não é traduzível. Letras de capa de revista são geradas no jogo.
 
@@ -16,6 +16,7 @@ Idiomas: **português (pt_BR) primeiro, inglês (en) depois** **[DECIDIDO]**.
 | Peça (descrição) | `ITEM_<ID>_DESC` | `ITEM_ASIA_TOP_01_DESC` |
 | Pedido (fala) | `ORDER_<ID>_DIALOGUE` | `ORDER_MAIN_ASIA_DIALOGUE` |
 | Região | `REGION_<ID>` | `REGION_ASIA` |
+| Menus da mesa | `DESK_<ELEMENTO>` (título do jogo: `GAME_TITLE`) | `DESK_PLAY` |
 
 ## Formato do CSV
 ```

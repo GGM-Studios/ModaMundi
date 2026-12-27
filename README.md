@@ -222,8 +222,8 @@ Este projeto documenta o caminho, e não só o resultado.
 
 | Semana | Período | Foco | Registro |
 |---|---|---|---|
-| 1 | 20/12 a 26/12 | Planejamento e pré-produção | [A PREENCHER] |
-| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | [A PREENCHER] |
+| 1 | 20/12 a 26/12 | Planejamento e pré-produção | ok |
+| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | falta |
 | 3 | 03/01 a 09/01 | Montagem de looks | [A PREENCHER] |
 | 4 | 10/01 a 16/01 | Pedidos, coleções e CTF | [A PREENCHER] |
 | 5 | 17/01 a 23/01 | Fama, loja, foto e salvamento | [A PREENCHER] |
@@ -231,7 +231,7 @@ Este projeto documenta o caminho, e não só o resultado.
 
 Rascunhos, croquis, moodboards e devlog ficam em [`docs/processo/`](docs/processo/README.md).
 
-## Roadmap `[PROPOSTA]`
+## Roadmap
 
 - **v1:** o escopo da seção Funcionalidades.
 - **v1.5:** capa de revista editável, reações e efeitos sonoros e visuais.
