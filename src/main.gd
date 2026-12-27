@@ -20,6 +20,7 @@ var _history: Array[StringName] = []
 
 
 func _ready() -> void:
+	TranslationServer.set_locale("pt_BR")
 	_show_desk(&"title")
 
 

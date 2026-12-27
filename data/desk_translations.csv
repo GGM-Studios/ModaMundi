@@ -15,3 +15,7 @@ UI_OPTIONS_TITLE,Opções,Options
 UI_ABOUT_TITLE,Sobre e créditos,About and credits
 UI_SHOP_TITLE,Loja,Shop
 UI_COMMON_BACK,Voltar,Back
+UI_OPTIONS_LANG_PT,Português,Português
+UI_OPTIONS_LANG_EN,English,English
+SCREEN_FREE_MODE,Modo livre,Free mode
+SCREEN_ORDERS_MODE,Pedidos,Orders

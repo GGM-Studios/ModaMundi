@@ -1,8 +1,12 @@
-[gd_scene format=3 uid="uid://bqemfpv8nsla6"]
+[gd_scene load_steps=3 format=3]
 
-[ext_resource type="PackedScene" uid="uid://cu4bxm88spo1d" path="res://src/desk/desk_section.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://src/desk/desk_section.tscn" id="1"]
+[ext_resource type="Script" path="res://src/desk/sections/options_section.gd" id="2"]
 
-[node name="Options" unique_id=1563063267 instance=ExtResource("1")]
+[node name="Options" instance=ExtResource("1")]
+script = ExtResource("2")
 id = &"options"
 title_key = "UI_OPTIONS_TITLE"
+links = Array[StringName]([])
+modes = Array[StringName]([])
 back_to = &"menu"
