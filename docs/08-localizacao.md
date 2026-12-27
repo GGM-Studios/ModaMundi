@@ -16,7 +16,7 @@ Idiomas: **português (pt_BR) primeiro, inglês (en) depois** **[DECIDIDO]**.
 | Peça (descrição) | `ITEM_<ID>_DESC` | `ITEM_ASIA_TOP_01_DESC` |
 | Pedido (fala) | `ORDER_<ID>_DIALOGUE` | `ORDER_MAIN_ASIA_DIALOGUE` |
 | Região | `REGION_<ID>` | `REGION_ASIA` |
-| Menus da mesa | `DESK_<ELEMENTO>` (título do jogo: `GAME_TITLE`) | `DESK_PLAY` |
+| Interface comum | `UI_COMMON_<ELEMENTO>` | `UI_COMMON_BACK` |
 
 ## Formato do CSV
 ```

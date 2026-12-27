@@ -1,11 +1,17 @@
 keys,pt_BR,en
-GAME_TITLE,Moda Mundi,Moda Mundi
-DESK_MENU,Menu,Menu
-DESK_PLAY,Jogar,Play
-DESK_GALLERY,Galeria,Gallery
-DESK_OPTIONS,Opções,Options
-DESK_ABOUT,Sobre e créditos,About and credits
-DESK_FREE,Modo livre,Free mode
-DESK_ORDERS,Pedidos,Orders
-DESK_SHOP,Loja,Shop
-DESK_BACK,Voltar,Back
+UI_TITLE_NAME,Moda Mundi,Moda Mundi
+UI_TITLE_MENU,Menu,Menu
+UI_MENU_TITLE,Menu,Menu
+UI_MENU_PLAY,Jogar,Play
+UI_MENU_GALLERY,Galeria,Gallery
+UI_MENU_OPTIONS,Opções,Options
+UI_MENU_ABOUT,Sobre e créditos,About and credits
+UI_PLAY_TITLE,Jogar,Play
+UI_PLAY_FREE,Modo livre,Free mode
+UI_PLAY_ORDERS,Pedidos,Orders
+UI_PLAY_SHOP,Loja,Shop
+UI_GALLERY_TITLE,Galeria,Gallery
+UI_OPTIONS_TITLE,Opções,Options
+UI_ABOUT_TITLE,Sobre e créditos,About and credits
+UI_SHOP_TITLE,Loja,Shop
+UI_COMMON_BACK,Voltar,Back

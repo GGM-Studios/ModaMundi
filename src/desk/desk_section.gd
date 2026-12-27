@@ -22,11 +22,11 @@ var _buttons: Dictionary[Button, String] = {}
 
 func _ready() -> void:
 	for target in links:
-		_add_button("DESK_" + String(target).to_upper(), section_requested.emit.bind(target))
+		_add_button(_key(target), section_requested.emit.bind(target))
 	for mode in modes:
-		_add_button("DESK_" + String(mode).to_upper(), gameplay_requested.emit.bind(mode))
+		_add_button(_key(mode), gameplay_requested.emit.bind(mode))
 	if back_to:
-		_add_button("DESK_BACK", section_requested.emit.bind(back_to))
+		_add_button("UI_COMMON_BACK", section_requested.emit.bind(back_to))
 	_update_texts()
 	set_active(false)
 
@@ -42,6 +42,11 @@ func set_active(active: bool) -> void:
 		button.focus_mode = Control.FOCUS_ALL if active else Control.FOCUS_NONE
 	if active and not _buttons.is_empty():
 		_buttons.keys()[0].grab_focus()
+
+
+## Follows UI_<SCREEN>_<ELEMENT>.
+func _key(element: StringName) -> String:
+	return "UI_%s_%s" % [String(id).to_upper(), String(element).to_upper()]
 
 
 func _add_button(key: String, on_pressed: Callable) -> void:

@@ -1,10 +1,9 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3 uid="uid://ca0eesl0c5e00"]
 
-[ext_resource type="PackedScene" path="res://src/desk/desk_section.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cu4bxm88spo1d" path="res://src/desk/desk_section.tscn" id="1"]
 
-[node name="Menu" instance=ExtResource("1")]
+[node name="Menu" unique_id=354534914 instance=ExtResource("1")]
 id = &"menu"
-title_key = "DESK_MENU"
+title_key = "UI_TITLE_NAME"
 links = Array[StringName]([&"play", &"gallery", &"options", &"about"])
-modes = Array[StringName]([])
 back_to = &"title"

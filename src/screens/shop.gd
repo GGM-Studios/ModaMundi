@@ -5,7 +5,7 @@ signal navigate(target: StringName)
 
 
 func _ready() -> void:
-	%Title.text = tr("DESK_SHOP")
-	%Back.text = tr("DESK_BACK")
+	%Title.text = tr("UI_SHOP_TITLE")
+	%Back.text = tr("UI_COMMON_BACK")
 	%Back.pressed.connect(navigate.emit.bind(&"back"))
 	%Back.grab_focus()
