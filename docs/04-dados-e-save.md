@@ -16,7 +16,7 @@
 | `preco_fama` | int | 0 se vier desbloqueada |
 | `desbloqueada_inicial` | bool | Peças do começo |
 
-## OrderData (pedido) **[PROPOSTA]**
+## RequestData (pedido) **[PROPOSTA]**
 | Campo | Tipo | Observação |
 |---|---|---|
 | `id` | String | |

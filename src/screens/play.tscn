@@ -31,11 +31,11 @@ layout_mode = 2
 text = "FREE_MODE"
 metadata/target = &"free_mode"
 
-[node name="OrdersModeButton" type="Button" parent="Box"]
+[node name="RequestsModeButton" type="Button" parent="Box"]
 custom_minimum_size = Vector2(240, 56)
 layout_mode = 2
-text = "ORDERS_MODE"
-metadata/target = &"orders_mode"
+text = "REQUESTS_MODE"
+metadata/target = &"requests_mode"
 
 [node name="BackButton" type="Button" parent="Box"]
 custom_minimum_size = Vector2(240, 56)

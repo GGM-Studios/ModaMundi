@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dte5d4ewmx7d1" path="res://src/screens/screen.gd" id="1"]
 
-[node name="OrdersMode" type="Control" unique_id=1421159066]
+[node name="RequestsMode" type="Control" unique_id=1421159066]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,7 +24,7 @@ theme_override_constants/separation = 16
 
 [node name="Title" type="Label" parent="Box" unique_id=1527026571]
 layout_mode = 2
-text = "SCREEN_ORDERS_MODE"
+text = "SCREEN_REQUESTS_MODE"
 horizontal_alignment = 1
 
 [node name="BackButton" type="Button" parent="Box" unique_id=583171138]

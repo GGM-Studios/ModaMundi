@@ -52,7 +52,7 @@ flowchart TD
   C --> P[Requests mode]
   C --> LJ[Shop]
   L --> M[Create character] --> AT[Atelier] --> F[Photos & Gallery]
-  P --> D[Customer's order] --> AT2[Atelier] --> E[Deliver look] --> FA[Obtain fame]
+  P --> D[Customer's request] --> AT2[Atelier] --> E[Deliver look] --> FA[Obtain fame]
   FA --> LJ
 ```
 

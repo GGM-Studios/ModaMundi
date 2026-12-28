@@ -5,5 +5,5 @@
 [node name="Play" unique_id=226702293 instance=ExtResource("1")]
 id = &"play"
 title_key = "UI_PLAY_TITLE"
-modes = Array[StringName]([&"free", &"orders", &"shop"])
+modes = Array[StringName]([&"free", &"requests", &"shop"])
 back_to = &"menu"

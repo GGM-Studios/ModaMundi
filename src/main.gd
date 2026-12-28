@@ -3,13 +3,13 @@ extends Node
 const DESK := preload("res://src/desk/desk.tscn")
 const GAMEPLAY := {
 	&"free_mode": "res://src/screens/free_mode.tscn",
-	&"orders_mode": "res://src/screens/orders_mode.tscn",
+	&"requests_mode": "res://src/screens/requests_mode.tscn",
 	&"shop": "res://src/screens/shop.tscn",
 }
 ## Names emitted by the desk mapped to gameplay screen ids.
 const DESK_MODES := {
 	&"free": &"free_mode",
-	&"orders": &"orders_mode",
+	&"requests": &"requests_mode",
 	&"shop": &"shop",
 }
 const DESK_SECTIONS: Array[StringName] = [&"title", &"menu", &"play", &"gallery", &"options", &"about"]

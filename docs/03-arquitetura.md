@@ -19,7 +19,7 @@ Cenas dedicadas em `src/screens/`, que pedem navegação pelo sinal `navigate`.
 | Cena | Função |
 |---|---|
 | `free_mode` | Modo livre |
-| `orders_mode` | Pedidos |
+| `requests_mode` | Pedidos |
 | `shop` | Loja (placeholder) |
 
 ### Planejadas [PROPOSTA]
@@ -37,7 +37,7 @@ Cenas dedicadas em `src/screens/`, que pedem navegação pelo sinal `navigate`.
 |---|---|
 | `GameState` | Fama, peças desbloqueadas, pedidos feitos, look atual |
 | `SaveManager` | Ler e gravar JSON ([04](04-dados-e-save.md)) |
-| `Catalog` | Carrega `ItemData` e `OrderData` |
+| `Catalog` | Carrega `ItemData` e `RequestData` |
 | `Settings` | Idioma e volume |
 
 ## Montagem do look
@@ -69,10 +69,10 @@ Pontos de atenção:
 - "Look completo" substitui superior e inferior: ao equipá-lo, esconda os dois. Trate no código de montagem.
 
 ## Checagem de pedido
-`OrderChecker.check(order, look)` devolve uma lista de booleanos, um por requisito. Interface mostra o checklist marcando cada item. Entrega só ativa com tudo `true`.
+`RequestChecker.check(request, look)` devolve uma lista de booleanos, um por requisito. Interface mostra o checklist marcando cada item. Entrega só ativa com tudo `true`.
 
 ## Sinais principais
-`item_equipped`, `look_changed`, `order_delivered`, `fame_changed`, `item_purchased`, `save_requested`.
+`item_equipped`, `look_changed`, `request_delivered`, `fame_changed`, `item_purchased`, `save_requested`.
 
 ## Estrutura de pastas **[PROPOSTA]**
 ```
@@ -85,7 +85,7 @@ Pontos de atenção:
 │   └── ui/
 ├── data/
 │   ├── items/      ItemData (.tres)
-│   ├── orders/     OrderData (.tres)
+│   ├── requests/     RequestData (.tres)
 │   └── i18n/       traduções (CSV)
 ├── assets/
 │   ├── pieces/<regiao>/<tipo>/
