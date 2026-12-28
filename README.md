@@ -48,18 +48,18 @@ flowchart TD
   B --> G[Galeria]
   B --> O[Opções]
   B --> S[Sobre e créditos]
-  C --> L[Modo livre]
-  C --> P[Modo pedidos]
+  C --> L[Modo Livre]
+  C --> P[Modo Pedidos]
   C --> LJ[Loja]
   L --> M[Montar personagem] --> AT[Ateliê] --> F[Foto e Galeria]
   P --> D[Diálogo com o cliente] --> AT2[Ateliê] --> E[Entregar look] --> FA[Receber fama]
   FA --> LJ
 ```
 
-### Modo livre
-Sem objetivos. O jogador monta o personagem (cor, olhos, boca, orelhas e mais), veste o look no ateliê, tira a foto e salva na galeria.
+### Modo Livre
+Sem objetivos. O jogador monta a personagem (cor, olhos, boca, orelhas e mais), veste o look no ateliê, tira a foto e salva na galeria.
 
-### Modo pedidos
+### Modo Pedidos
 Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateliê, entrega e recebe **fama** (com opção de fotografar o look e acessar a loja em seguida).
 
 - **6 pedidos principais** (estrela dourada), um por região.
@@ -74,15 +74,15 @@ Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateli�
 Montagem do look com **cor e textura**. O contexto cultural de cada peça aparece no jogo, possivelmente dentro do ateliê.
 
 - O manequim fica centralizado, sobre um papel com textura ou uma tela.
-- À esquerda ficam as opções de edição do corpo (só no modo Livre).
+- À esquerda ficam as opções de edição do corpo (só no Modo Livre).
 - À direita ficam as roupas (nos dois modos), apresentadas como notas de um fichário ou algo do gênero.
 
 ### Visual e navegação
 Os menus iniciais ficam em uma única mesa de trabalho artesanal, onde folhas, documentos e materiais de arte estão espalhados. A navegação entre eles lembra a de *The Binding of Isaac: Rebirth*: uma câmera se move suavemente de seção em seção (Tela inicial, Menu, Jogar, Galeria, Opções e Sobre/Créditos).
 
-Ao iniciar uma atividade (**Modo livre**, **Pedidos** ou **Loja**), o jogo transiciona para uma nova cena com ambientação própria:
-- **Ateliê (Modo livre e Pedidos):** mantém a estrutura de bancada com ambientação renovada (manequim centralizado, opções da personagem à esquerda e fichário de roupas à direita).
-- **Balcão de Pedidos:** no início do modo Pedidos, a câmera sai da bancada de trabalho para mostrar o cliente atrás de um balcão, apresentando seu pedido por meio de linhas de diálogo. Assim que o pedido é aceito, a câmera retorna à bancada para o jogador montar o look.
+Ao iniciar uma atividade (**Modo Livre**, **Pedidos** ou **Loja**), o jogo faz a transição para uma nova cena com ambientação própria:
+- **Ateliê (Modo Livre e Pedidos):** mantém a estrutura de bancada com ambientação renovada (manequim centralizado, opções da personagem à esquerda e fichário de roupas à direita).
+- **Balcão de Pedidos:** no início do Modo Pedidos, a câmera sai da bancada de trabalho para mostrar o cliente atrás de um balcão, apresentando seu pedido por meio de linhas de diálogo. Assim que o pedido é aceito, a câmera retorna à bancada para o jogador montar o look.
 
 
 ### Foto e galeria
@@ -97,13 +97,13 @@ Captura do look, download em PNG e galeria dos looks salvos.
 3. Norte da África
 4. Sul da África
 5. Ásia
-6. Oceânia
+6. Oceania
 
 ## Funcionalidades
 
 **Versão 1**
-- Modo livre e modo pedidos
-- Montagem de personagem (modo livre)
+- Modo Livre e Modo Pedidos
+- Montagem de personagem (Modo Livre)
 - Montagem de look por cor e textura
 - Menus artesanais em mesa única com câmera e cenas dedicadas para ateliê, balcão e loja
 - 6 coleções, com contexto cultural
@@ -178,7 +178,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 Feita à mão e digitalizada.
 
 1. Um manequim base com linhas de referência é impresso em folhas A4.
-2. Sabs e Hynak4 desenham as peças por cima.
+2. Sabs e Hynak4 desenham as peças sobre o molde.
 3. As folhas são escaneadas (1654×2339 px) e cortadas a 90%, sem redimensionar a arte.
 4. As peças são tratadas digitalmente, comprimidas em WebP transparente e entram no jogo **em tons de cinza**, para o shader aplicar cor e textura.
 
@@ -201,7 +201,7 @@ Feita à mão e digitalizada.
 
 **Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
 
-Estilo visual: artesanal, clima tranquilo, cores suaves. Paleta: Tons de bege (`#F2E8D5`, `#D5C2A5`), marrons (`#7D5333`, `#463020`, `#382E28`), verde oliva (`#6F7D5C`) e vermelho terracota (`#B8523B`, `#C97A63`).
+Estilo visual: artesanal, clima tranquilo, cores suaves. Paleta: tons de bege (`#F2E8D5`, `#D5C2A5`), marrons (`#7D5333`, `#463020`, `#382E28`), verde oliva (`#6F7D5C`) e vermelho terracota (`#B8523B`, `#C97A63`).
 
 ## Salvamento e privacidade
 
@@ -222,10 +222,10 @@ Este projeto documenta o caminho, e não só o resultado.
 
 | Semana | Período | Foco | Registro |
 |---|---|---|---|
-| 1 | 20/12 a 26/12 | Planejamento e pré-produção | ok |
-| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | falta |
+| 1 | 20/12 a 26/12 | Planejamento e pré-produção | OK |
+| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | Pendente |
 | 3 | 03/01 a 09/01 | Montagem de looks | [A PREENCHER] |
-| 4 | 10/01 a 16/01 | Pedidos, coleções e CTF | [A PREENCHER] |
+| 4 | 10/01 a 16/01 | Pedidos, coleções e CT (Cor e Textura) | [A PREENCHER] |
 | 5 | 17/01 a 23/01 | Fama, loja, foto e salvamento | [A PREENCHER] |
 | 6 | 24/01 a 30/01 | Testes, correções e entrega | [A PREENCHER] |
 

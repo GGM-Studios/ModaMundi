@@ -1,78 +1,96 @@
 # Moda Mundi (working title)
 
-> A 2D browser fashion game about creative freedom: building women's looks that mix the cultures of different regions of the world.
+> A 2D fashion game for browsers, centered on creative freedom in putting together women’s outfits that bring together cultures from different regions of the world.
 
-[🇧🇷 Português](README.md) · 🇺🇸 English
+🇺🇸 English · [🇧🇷 Portuguese](README.md)
 
-![Game cover](docs/img/capa.png) <!-- [TO FILL] -->
+[If you’re working on the project, click here](docs/README.md)
+
+<!-- ![Capa do jogo](docs/img/capa.png) <!-- [A PREENCHER] -->
 
 ## About
 
-**Moda Mundi** is an indie dress-up game made to be light, quick and visual, mainly on smartphones. Players build looks by mixing pieces from six collections inspired by cultures from different regions, and experiment with **color, texture and shape**.
+**Moda Mundi** is an indie *dress-up* fashion game designed to be light, quick, and visual, especially on mobile. Players put together outfits by mixing pieces from six collections inspired by cultures from different regions, and experiment with **color and texture** in a calm, handcrafted visual style.
 
-The project is also a **portfolio** for game development and fashion design students.
+The project also serves as a **portfolio** for game development and fashion design students.
 
-**Audience:** people interested in fashion, girls aged 8 to 15, and casual players looking for light, quick entertainment on their phones.
+**Audience:** People interested in fashion, girls ages 8 to 15, and casual players looking for quick, light entertainment on their smartphones.
 
 ### Principles
 
-- No scores, rankings or ratings of looks. Orders have an objective checklist: done or not done.
+- No scores, rankings, or ratings for outfits. Requests use an objective checklist: either you meet the requirements or you don’t.
 - Creative freedom comes first.
-- Cultural diversity with context and respect.
-- Stars (gold and blue) are only the icon showing that an order is available in that region. They are not a rating.
+- Cultural diversity, presented with context and respect.
+- A peaceful atmosphere: soft colors, with no overly bold or vibrant hues.
+- Handcrafted aesthetic: putting together an outfit should feel like creating a small work of art.
+- The stars (gold and blue) only indicate that there’s a request in that region. They are not ratings.
 
 ## Status
 
-🚧 **In preparation.** Development is planned from 12/20/2026 to the first week of February 2027 (6 weeks).
-
-## Play
+🚧 **In preparation.** Development is scheduled to run from 12/20/2026 through the first week of February 2027 (6 weeks).
+<!--
+## Play Now
 
 | Where | Link |
 |---|---|
-| Browser (Vercel or Cloudflare) | [TO FILL] |
-| itch.io | [TO FILL] |
-| Android | [TO FILL] (if possible) |
-| iOS | [TO FILL] (if possible) |
+| Browser (Vercel or Cloudflare) | [TO BE FILLED IN] |
+| itch.io | [TO BE FILLED IN] |
+| Android | [TO BE FILLED IN] (if possible) |
+| iOS | [TO BE FILLED IN] (if possible) |
+-->
 
 ## How the game works
 
 ```mermaid
 flowchart TD
-  A[Title screen] --> B[Menu]
+  A[Main menu] --> B[Menu]
   B --> C[Play]
   B --> G[Gallery]
   B --> O[Options]
-  B --> S[About and credits]
+  B --> S[About & credits]
   C --> L[Free mode]
-  C --> P[Orders mode]
-  L --> M[Build character] --> AT[Studio] --> F[Photo] --> CRL[Optional magazine cover]
-  P --> D[Client dialogue] --> AT2[Studio] --> E[Deliver look] --> FA[Earn fame] --> CR[Optional magazine cover]
-  FA --> LJ[Shop]
+  C --> P[Requests mode]
+  C --> LJ[Shop]
+  L --> M[Create character] --> AT[Atelier] --> F[Photos & Gallery]
+  P --> D[Customer's order] --> AT2[Atelier] --> E[Deliver look] --> FA[Obtain fame]
+  FA --> LJ
 ```
 
-### Free mode
-No goals. Players build their character (color, eyes, mouth, ears and more), dress the look in the studio, take a photo and, if they want, build a magazine cover.
+### Free Mode
+No objectives. The player customizes the character (skin color, eyes, mouth, ears, and more), puts together an outfit in the atelier, takes a photo, and saves it to the gallery.
 
-### Orders mode
-A client asks for a look in a short dialogue. Players build the look in the studio, deliver it and earn **fame**.
+### Request Mode
+A customer asks for an outfit in a quick dialogue. The player puts together the look in the atelier, delivers it, and earns **fame** (with the option to photograph the outfit and visit the shop afterward).
 
-- **6 main orders** (gold star), one per region.
-- **Side orders** (blue star), unlocked after the main ones.
-- **Checklist:** collection(s), piece type (pants or skirt, shirt or dress), color and texture.
-- The fun is in mixing pieces from different cultures, colors and patterns.
+- **6 main requests** (gold star), one for each region.
+- **Side requests** (blue star), unlocked after the main ones.
+- **Checklist:** collection(s), garment type (pants or skirt, shirt or dress), color, and texture.
+- The fun is in mixing pieces from different cultures, colors, and patterns.
 
-### Fame and shop
-**Fame** is the in-game currency. Players spend it in the shop on new pieces, accessories and, possibly, face shapes and skin tones.
+### Fame and Shop
+**Fame** is the game’s currency. Players can use it to buy new clothes, accessories, and possibly skin tones in the shop.
 
-### Studio
-Look building with **Color, Texture and Shape (CTF)**. Each piece's cultural context is shown in the game, possibly inside the studio.
+### Atelier
+Putting together an outfit with **color and texture**. The cultural context of each item is shown in the game, possibly within the atelier.
 
-### Photo and gallery
-Look capture, PNG download and a gallery of saved looks.
+- The mannequin is centered on a sheet of textured paper or a canvas.
+- Body customization options are on the left (Free Mode only).
+- Clothes are on the right (in both modes), presented like pages in a binder or something similar.
+
+### Visual design and navigation
+The opening menus are arranged on a single craft worktable, with papers, documents, and art supplies scattered across it. Navigating between them is reminiscent of *The Binding of Isaac: Rebirth*: the camera moves smoothly from section to section (Home, Menu, Play, Gallery, Options, and About/Credits).
+
+When starting an activity (**Free Mode**, **Requests**, or **Shop**), the game transitions to a new scene with its own setting:
+- **Atelier (Free Mode and Requests):** keeps the worktable layout but refreshes the setting (mannequin centered, character options on the left, and clothing binder on the right).
+- **Request Counter:** At the start of Request Mode, the camera moves away from the worktable to show the customer behind a counter, explaining their request through dialogue. Once the request is accepted, the camera returns to the worktable so the player can put together the outfit.
+
+
+### Photos and Gallery
+Capture the outfit, download it as a PNG, and view a gallery of saved outfits.
 
 ## Collections
 
-6 collections, each with 6 to 8 pieces (36 to 48 in total). Each collection is a button with the region's name or icon.
+6 collections, each with 6 to 8 items (36 to 48 total). Each collection is a button labeled with the region's name or icon.
 
 1. North America
 2. Latin America
@@ -84,46 +102,50 @@ Look capture, PNG download and a gallery of saved looks.
 ## Features
 
 **Version 1**
-- Free mode and orders mode
-- Character creation (free mode)
-- Look building by color, texture and shape
-- 6 collections, with cultural context
-- Orders with checklist, fame and shop
-- Photo with PNG download, gallery and optional magazine cover (in both modes)
-- Local saving, no login
+- Free Mode and Requests modes
+- Character customization (Free mode)
+- Create outfits by color and texture
+- Handcrafted menus on a single table, with a camera and dedicated scenes for the atelier, counter, and shop
+- 6 collections with cultural context
+- Requests with a checklist, fame, and a shop
+- Take photos, download them as PNGs, and view them in a gallery
+- Local saving, no login required
 - Portuguese and English
 - Web, and Android/iOS if possible
 
-**If time allows**
-- Editable magazine cover: text, colors, filters and stickers
-- Reactions when dressing a piece (💓 👍 😝 😄)
+**If there's time**
+- **Magazine cover (optional):** an extra feature for decorating the final photo with text, colors, filters, and stickers. It isn't required to complete the outfit—the player can take a photo and save it directly to the gallery without creating a cover.
+- Reactions to putting on an item (💓 👍 😝 😄)
 - Sound and visual effects
+
 
 **Out of scope**
 - Telemetry
+- Shape (face or item shape)
 - Sign-up and login
-- Scores, rankings and ratings
+- Scores, rankings, and ratings
 
 ## Platforms
 
 | Platform | Status |
 |---|---|
-| Web (HTML5) | Main |
+| Web (HTML5) | Primary |
 | Android | If possible |
 | iOS | If possible (requires a Mac and Xcode) |
 
-Tested browsers and devices: [TO FILL].
+Tested browsers and devices: [TO BE FILLED IN].
 
-## Tech
+## Technology
 
 - **Engine:** Godot 4.8
-- **Export:** Web (HTML5), Android and iOS (if possible)
+- **Export:** Web (HTML5), Android, and iOS (if possible)
 - **Hosting:** Vercel or Cloudflare, and itch.io
-- **Renderer:** Compatibility (required for Web) `[TO CONFIRM]`
+- **Renderer:** Compatibility (required for Web)
+- **Navigation:** table scene (`Desk`) with `Camera2D` for the initial menus, transitioning to dedicated gameplay scenes (Atelier/Counter and Shop).
 - **Saving:** JSON in `user://` (IndexedDB in the browser)
-- **Color and texture:** shader over grayscale pieces `[TO CONFIRM]`
-- **Piece data:** `ItemData` (Godot Resource) `[TO CONFIRM]`
-- **Dependencies and plugins:** [TO FILL]
+- **Color and texture:** shader applied to grayscale items
+- **Item data:** `ItemData` (Godot Resource) `[TO BE CONFIRMED]`
+- **Dependencies and plugins:** [TO BE FILLED IN]
 
 ### How to run
 
@@ -131,7 +153,7 @@ Tested browsers and devices: [TO FILL].
 2. Clone the repository.
 3. Open `project.godot` in Godot.
 4. To play: press F5.
-5. To export for Web: `Project > Export > Web`. Test by serving the exported folder over HTTP, not by opening the `.html` directly.
+5. To export for Web: `Project > Export > Web`. Test by serving the exported folder over HTTP; don't open the `.html` directly.
 
 ### Repository structure `[PROPOSAL]`
 
@@ -143,24 +165,24 @@ Tested browsers and devices: [TO FILL].
 ├── AGENTS.md
 ├── docs/            developer documentation
 ├── src/             scenes and scripts
-├── data/            ItemData, orders and texts
+├── data/            ItemData, requests, and texts
 ├── assets/
 │   ├── pieces/      <region>/<type>/ (top, bottom, ...)
 │   ├── character/   body, hair, eyes, mouth, ear, nose
 │   └── ui/
-└── export/          builds (not in Git)
+└── export/          builds (ignored by Git)
 ```
 
-## Art
+## Artwork
 
-Hand drawn and digitized.
+Handmade and digitized.
 
 1. A base mannequin with guide lines is printed on A4 sheets.
-2. Sabs and Hynak4 draw the pieces on top of it.
-3. The sheets are scanned (1654×2339 px) and cropped to 90%, without resizing the art.
-4. Pieces are digitally processed, compressed to transparent WebP and enter the game **in grayscale**, so the shader can apply color and texture.
+2. Sabs and Hynak4 draw the pieces over the template
+3. The sheets are scanned (1654×2339 px) and cropped to 90%, without resizing the artwork.
+4. The pieces are digitally processed, compressed as transparent WebP files, and added to the game **in grayscale** so the shader can apply color and texture.
 
-**Canvas:** 1488×2104 px. It is the scanned sheet (1654×2339 px) cropped to 90%, without resizing the art.
+**Canvas:** 1488×2104 px. This is the scanned sheet (1654×2339 px), cropped to 90% without resizing the artwork.
 
 **Layer order (back to front):**
 
@@ -174,72 +196,72 @@ Hand drawn and digitized.
 8. Shoes
 9. Bottom
 10. Top
-11. Full look (replaces the previous ones)
+11. Complete outfit (replaces the bottom and top, showing a preset, editable combination)
 12. Accessories
 
-**Tools:** Krita, paint.net, scanner, Canva and physical drawing supplies.
+**Tools:** Krita, paint.net, scanner, Canva, and traditional drawing materials.
 
-Visual style and palette: [TO FILL]
+Visual style: handmade, relaxed feel, soft colors. Palette: beige tones (`#F2E8D5`, `#D5C2A5`), browns (`#7D5333`, `#463020`, `#382E28`), olive green (`#6F7D5C`), and terracotta red (`#B8523B`, `#C97A63`).
 
 ## Saving and privacy
 
-- Progress is saved on the device itself, as JSON. Nothing is sent to servers.
-- The game **collects no data** and has no login.
-- Clearing site data, using a private tab or switching devices can erase progress.
-- Backup by file export (download on phones) or save code: [TO CONFIRM]
+- Progress is saved locally on your device as JSON. Nothing is sent to any servers.
+- The game **does not collect data** and has no login.
+- Clearing site data, using a private browsing tab, or switching devices may erase your progress.
+- Back up by exporting a file (download on mobile) or using a save code: [TO BE CONFIRMED]
 
-## Points of attention
+## Things to keep in mind
 
-- WebP shrinks file size, but in video memory each 1488×2104 layer still takes about 12.5 MB. So the game only loads a piece when it is selected.
-- iOS requires a Mac, Xcode and a developer account.
-- Known issues: [TO FILL during development]
+- WebP reduces file sizes, but in video memory each 1488×2104 layer still takes up about 12.5 MB. That's why the game only loads a piece when you select it.
+- iOS requires a Mac, Xcode, and a developer account.
+- Known issues: [TO BE FILLED IN during development]
 
 ## Development process
 
-This project documents the journey, not just the result.
+This project documents the journey, not just the end result.
 
 | Week | Period | Focus | Log |
 |---|---|---|---|
-| 1 | 12/20 to 12/26 | Planning and pre-production | [TO FILL] |
-| 2 | 12/27 to 01/02 | Technical structure and prototype | [TO FILL] |
-| 3 | 01/03 to 01/09 | Look building | [TO FILL] |
-| 4 | 01/10 to 01/16 | Orders, collections and CTF | [TO FILL] |
-| 5 | 01/17 to 01/23 | Fame, shop, photo and saving | [TO FILL] |
-| 6 | 01/24 to 01/30 | Testing, fixes and delivery | [TO FILL] |
+| 1 | 12/20 to 12/26 | Planning and preproduction | OK |
+| 2 | 12/27 to 01/02 | Technical setup and prototype | Missing |
+| 3 | 01/03 to 01/09 | Outfit Styling | [TO BE FILLED IN] |
+| 4 | Jan 10–16 | Requests, Collections, and CT (Color & Texture) | [TO BE FILLED IN] |
+| 5 | Jan 17–23 | Fame, shop, photos, and saving | [TO BE FILLED IN] |
+| 6 | Jan 24–30 | Testing, Fixes, and Release | [TO BE FILLED IN] |
 
-Sketches, croquis, moodboards and devlog live in [`docs/processo/`](docs/processo/README.md).
+Drafts, sketches, mood boards, and devlogs are in [`docs/processo/`](docs/processo/README.md).
 
-## Roadmap `[PROPOSAL]`
+## Roadmap
 
-- **v1:** the scope in the Features section.
-- **v1.5:** editable magazine cover, reactions and sound/visual effects.
-- **v2:** [TO DEFINE] (e.g. new face shapes and skin tones, more orders and collections)
+- **v1:** the scope outlined in the Features section.
+- **v1.5:** an editable magazine cover, reactions, and audio and visual effects.
+- **v2:** `[TO BE DETERMINED]` (e.g., new skin tones, more requests and collections)
 
 ## Team
 
 | Person | Role | Links |
 |---|---|---|
-| GGM | Programming, architecture, interface and management | [TO FILL] |
-| Sabs | Art direction, clothing and collections | [TO FILL] |
-| Hynak4 | Characters, poses, eyes, mouths and expressions | [TO FILL] |
-| Gabs | Programming support and interfaces | [TO FILL] |
+| GGM | Programming, architecture, interface design, and project management | [TO BE FILLED IN] |
+| Sabs | Art direction, clothing, and collections | [TO BE FILLED IN] |
+| Hynak4 | Characters, poses, eyes, mouths, and expressions | [TO BE FILLED IN] |
+| Gabs | Programming and interface support | [TO BE FILLED IN] |
 
-Independent project, made on the team's own initiative.
+An independent, self-funded project.
 
-## Feedback and contributions
+## Feedback and Contributions
 
-Suggestions and bug reports are welcome from friends and game development communities. Channel: [TO FILL].
+Suggestions and bug reports are welcome from friends and game development communities. Channel: [TO BE FILLED IN].
 
 ## License
 
-- Code: [TO DEFINE]
-- Art: [TO DEFINE]
+- Code: [TO BE DETERMINED]
+- Art: [TO BE DETERMINED]
 
-## Credits and references
+## Credits and References
 
-- Cultural references and research sources: [TO FILL]
-- Fonts, sounds and music: [TO FILL]
+- Cultural references and research sources: [TO BE FILLED IN]
+- Fonts, sounds, and music: [TO BE FILLED IN]
 
 ## Documentation
 
-Developer documentation in [`docs/`](docs/README.md) (Portuguese).
+Developer documentation is available at [`docs/`](docs/README.md).
