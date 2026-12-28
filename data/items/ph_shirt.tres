@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/data/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"ph_shirt"
+name_key = "ITEM_PH_SHIRT_NAME"
+region = &"latin_america"
+type = 0
+layer = 9
+art_path = "res://assets/pieces/latin_america/shirt/ph_shirt.webp"
+texture = &""
+description_key = "ITEM_PH_SHIRT_DESC"
+culture_source = "[A PREENCHER]"
+fame_price = 0
+unlocked = true

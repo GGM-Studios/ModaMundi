@@ -1,0 +1,10 @@
+keys,pt_BR,en
+ITEM_PH_SHIRT_NAME,Camisa (teste),Test shirt
+ITEM_PH_SHIRT_DESC,[A PREENCHER],[A PREENCHER]
+ITEM_PH_SKIRT_NAME,Saia (teste),Test skirt
+ITEM_PH_SKIRT_DESC,[A PREENCHER],[A PREENCHER]
+ITEM_PH_PANTS_NAME,Calça (teste),Test pants
+ITEM_PH_PANTS_DESC,[A PREENCHER],[A PREENCHER]
+ITEM_PH_DRESS_NAME,Vestido (teste),Test dress
+ITEM_PH_DRESS_DESC,[A PREENCHER],[A PREENCHER]
+REQUEST_TEST_01_DIALOG,"Pedido de teste: saia da América Latina, com verde e listras.","Test request: a Latin American skirt, with green and stripes."

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RequestData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/data/request_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"test_01"
+type = 0
+region = &"latin_america"
+dialog_key = "REQUEST_TEST_01_DIALOG"
+fame_reward = 10
+required_regions = Array[StringName]([&"latin_america"])
+required_types = Array[int]([2])
+required_colors = Array[StringName]([&"green"])
+required_textures = Array[StringName]([&"stripes"])
