@@ -1,9 +1,0 @@
-[gd_scene format=3 uid="uid://vofwj1ln5adu"]
-
-[ext_resource type="PackedScene" uid="uid://cu4bxm88spo1d" path="res://src/desk/desk_section.tscn" id="1"]
-
-[node name="Play" unique_id=226702293 instance=ExtResource("1")]
-id = &"play"
-title_key = "UI_PLAY_TITLE"
-modes = Array[StringName]([&"free", &"requests", &"shop"])
-back_to = &"menu"

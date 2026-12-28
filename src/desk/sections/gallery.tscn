@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://bdl3xlsnnw6ds"]
-
-[ext_resource type="PackedScene" uid="uid://cu4bxm88spo1d" path="res://src/desk/desk_section.tscn" id="1"]
-
-[node name="Gallery" unique_id=456371252 instance=ExtResource("1")]
-id = &"gallery"
-title_key = "UI_GALLERY_TITLE"
-back_to = &"menu"

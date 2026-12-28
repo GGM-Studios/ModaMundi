@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://src/mesa/secao_mesa.tscn" id="1"]
+[ext_resource type="Script" path="res://src/mesa/secoes/secao_opcoes.gd" id="2"]
+
+[node name="Opcoes" instance=ExtResource("1")]
+script = ExtResource("2")
+id = &"opcoes"
+chave_titulo = "IU_OPCOES_TITULO"
+ligacoes = Array[StringName]([])
+modos = Array[StringName]([])
+voltar_para = &"menu"

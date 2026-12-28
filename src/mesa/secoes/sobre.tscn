@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bumofsb61qrp6"]
+
+[ext_resource type="PackedScene" uid="uid://cu4bxm88spo1d" path="res://src/mesa/secao_mesa.tscn" id="1"]
+
+[node name="Sobre" unique_id=827778588 instance=ExtResource("1")]
+id = &"sobre"
+chave_titulo = "IU_SOBRE_TITULO"
+voltar_para = &"menu"

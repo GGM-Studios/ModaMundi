@@ -3,10 +3,10 @@ extends RefCounted
 
 
 # Um booleano por requisito. Uma peça pode cumprir vários.
-static func verificar(pedido: DadosPedido, look: Look, texturas: Dictionary) -> Array[bool]:
+static func verificar(pedido: DadosPedido, visual: Visual, texturas: Dictionary) -> Array[bool]:
 	var resultado: Array[bool] = []
 	for requisito in pedido.requisitos:
-		resultado.append(look.em_ordem().any(
+		resultado.append(visual.em_ordem().any(
 				func(item: Dictionary) -> bool: return _atende(requisito, item, texturas)))
 	return resultado
 

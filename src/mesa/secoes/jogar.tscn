@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://vofwj1ln5adu"]
+
+[ext_resource type="PackedScene" uid="uid://cu4bxm88spo1d" path="res://src/mesa/secao_mesa.tscn" id="1"]
+
+[node name="Jogar" unique_id=226702293 instance=ExtResource("1")]
+id = &"jogar"
+chave_titulo = "IU_JOGAR_TITULO"
+modos = Array[StringName]([&"livre", &"pedidos", &"loja"])
+voltar_para = &"menu"

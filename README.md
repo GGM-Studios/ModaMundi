@@ -141,7 +141,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 - **Exportação:** Web (HTML5), Android e iOS (se der)
 - **Hospedagem:** Vercel ou Cloudflare, e itch.io
 - **Renderer:** Compatibility (necessário para Web)
-- **Navegação:** cena de mesa (`Desk`) com `Camera2D` para os menus iniciais, transitando para cenas dedicadas de gameplay (Ateliê/Balcão e Loja).
+- **Navegação:** cena de mesa (`Mesa`) com `Camera2D` para os menus iniciais, transitando para cenas dedicadas de gameplay (Ateliê/Balcão e Loja).
 - **Salvamento:** JSON em `user://` (IndexedDB no navegador)
 - **Cor e textura:** shader sobre peças em tons de cinza
 - **Dados das peças:** Resources do Godot (`DadosPeca`) `[PROPOSTA]`

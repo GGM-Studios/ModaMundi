@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dgdwcag84vle3"
+
+[deps]
+
+files=["res://data/traducoes/mesa.pt_BR.translation", "res://data/traducoes/mesa.en.translation"]
+
+source_file="res://data/traducoes/mesa.csv"
+dest_files=["res://data/traducoes/mesa.pt_BR.translation", "res://data/traducoes/mesa.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

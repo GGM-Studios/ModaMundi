@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b6lsf3exe61ia"]
+
+[ext_resource type="PackedScene" path="res://src/mesa/secao_mesa.tscn" id="1"]
+
+[node name="Inicio" unique_id=1331956919 instance=ExtResource("1")]
+id = &"inicio"
+chave_titulo = "IU_INICIO_NOME"
+ligacoes = Array[StringName]([&"menu"])

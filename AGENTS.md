@@ -77,8 +77,8 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 `src/` cenas e scripts · `data/` DadosPeca, pedidos, textos · `assets/` arte · `docs/` documentação para devs (comece por `docs/README.md`) · `export/` builds (fora do Git). `[PROPOSTA]`
 
 ## Convenções
-- Todos os identificadores e campos em **português**, sem acento (`regiao`, `calcado`). Nomes da própria Godot ficam como são. Textos de jogo em chaves traduzíveis.
-- **Arquitetura de Cenas:** Os menus operam em uma cena única (`Desk`) com `Camera2D` navegando entre subcenas. Ao iniciar o gameplay (**Modo livre**, **Pedidos** ou **Loja**), o gerenciador (`Main` ou autoload) faz a transição para a cena correspondente de jogo (Ateliê/Balcão ou Loja).
+- Todos os identificadores e campos em **português**, sem acento (`regiao`, `calcado`). Exceção: as pastas principais `src/`, `data/` e `assets/`. Nomes da própria Godot ficam como são. Textos de jogo em chaves traduzíveis.
+- **Arquitetura de Cenas:** Os menus operam em uma cena única (`Mesa`) com `Camera2D` navegando entre subcenas. Ao iniciar o gameplay (**Modo livre**, **Pedidos** ou **Loja**), o gerenciador (`Principal` ou autoload) faz a transição para a cena correspondente de jogo (Ateliê/Balcão ou Loja).
 - Seção não carrega arte pesada ao entrar: peças só quando selecionadas (ver Memória).
 - Mudanças pequenas e testáveis. Teste no navegador e no celular antes de dar por pronto.
 

@@ -23,7 +23,7 @@ Registre aqui toda decisão importante: o que foi decidido, por quê e quando. I
 | dez/2026 | Capa de revista opcional, nos dois modos | Dar um fechamento visual ao look | Decidido |
 | dez/2026 | Idiomas: português e depois inglês | Público brasileiro e portfólio | Decidido |
 | dez/2026 | Documentação: README para GitHub, AGENTS.md para IAs e docs/ para devs | Públicos diferentes | Decidido |
-|27/12/2026 | Menus passam de cenas separadas para uma mesa única (`Desk` + `Camera2D`). Ateliê, Balcão e Loja ficam em cenas dedicadas. | Melhor fluxo de navegação | Decidido |
+|27/12/2026 | Menus passam de cenas separadas para uma mesa única (`Mesa` + `Camera2D`). Ateliê, Balcão e Loja ficam em cenas dedicadas. | Melhor fluxo de navegação | Decidido |
 | 28/12/2026 | Identificadores e campos em português | Padronizar o projeto | Decidido |
 | 28/12/2026 | Pastas região/tipo, sem região no nome do arquivo | Evitar repetição | Decidido |
 | 28/12/2026 | Botões Superior, Inferior, Completo, Casaco, Calçado e Acessório. Peças sempre individuais | Organizar o ateliê | Decidido |
