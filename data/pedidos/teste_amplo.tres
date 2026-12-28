@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="DadosPedido" format=3]
+
+[ext_resource type="Script" path="res://src/data/dados_pedido.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/requisito.gd" id="2"]
+
+[sub_resource type="Resource" id="r0"]
+script = ExtResource("2")
+descricao_chave = "REQ_TESTE_AMPLO_0"
+cor = &"amarelo"
+
+[resource]
+script = ExtResource("1")
+id = "teste_amplo"
+tipo = 0
+regiao = &"america_latina"
+fala_chave = "PEDIDO_TESTE_AMPLO_FALA"
+requisitos = Array[ExtResource("2")]([SubResource("r0")])
+recompensa_fama = 10

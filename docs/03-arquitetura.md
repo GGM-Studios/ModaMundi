@@ -83,7 +83,7 @@ Pontos de atenção:
 │   └── ui/
 ├── data/
 │   ├── pecas/      DadosPeca (.tres)
-│   ├── requests/     DadosPedido (.tres)
+│   ├── pedidos/    DadosPedido (.tres)
 │   └── i18n/       traduções (CSV)
 ├── assets/
 │   ├── pecas/<regiao>/<tipo>/

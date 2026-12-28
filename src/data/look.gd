@@ -1,20 +1,29 @@
 class_name Look
 extends RefCounted
-# Peças vestidas: uma por camada. Vestir substitui a peça da mesma camada.
+# Uma peça por camada. Vestir substitui a peça da mesma camada.
 
-var pieces: Dictionary = {}  # { ItemData.Layer: ItemData }
-
-
-func wear(item: ItemData) -> void:
-	pieces[item.layer] = item
+var camadas: Dictionary = {}  # { camada: { "peca", "cor", "textura" } }
 
 
-func wear_outfit(outfit: OutfitData, items: Dictionary) -> void:
-	wear(items[outfit.top_id])
-	wear(items[outfit.bottom_id])
+func vestir(peca: DadosPeca, cor: StringName = &"") -> void:
+	camadas[peca.camada] = { "peca": peca, "cor": cor, "textura": peca.textura }
 
 
-func sorted_pieces() -> Array:
-	var layers := pieces.keys()
-	layers.sort()
-	return layers.map(func(layer: int) -> ItemData: return pieces[layer])
+func vestir_conjunto(conjunto: DadosConjunto, pecas: Dictionary) -> void:
+	vestir(pecas[conjunto.superior_id])
+	vestir(pecas[conjunto.inferior_id])
+
+
+func pintar(camada: int, cor: StringName) -> void:
+	camadas[camada].cor = cor
+
+
+func aplicar_textura(camada: int, textura: String) -> void:
+	camadas[camada].textura = textura
+
+
+# Itens vestidos, de trás para frente.
+func em_ordem() -> Array:
+	var chaves := camadas.keys()
+	chaves.sort()
+	return chaves.map(func(c: int) -> Dictionary: return camadas[c])

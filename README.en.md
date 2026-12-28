@@ -64,7 +64,7 @@ A customer asks for an outfit in a quick dialogue. The player puts together the 
 
 - **6 main requests** (gold star), one for each region.
 - **Side requests** (blue star), unlocked after the main ones.
-- **Checklist:** collection(s), garment type (pants or skirt, shirt or dress), color, and texture.
+- **Checklist:** varies per request and may combine garment type, color, texture and region of origin.
 - The fun is in mixing pieces from different cultures, colors, and patterns.
 
 ### Fame and Shop
@@ -121,7 +121,7 @@ Capture the outfit, download it as a PNG, and view a gallery of saved outfits.
 
 **Out of scope**
 - Telemetry
-- Shape (face or item shape)
+- Shape variations for clothing pieces
 - Sign-up and login
 - Scores, rankings, and ratings
 
@@ -167,7 +167,7 @@ Tested browsers and devices: [TO BE FILLED IN].
 ├── src/             scenes and scripts
 ├── data/            ItemData, requests, and texts
 ├── assets/
-│   ├── pieces/      <region>/<type>/ (top, bottom, ...)
+│   ├── pecas/       <regiao>/<type>/ (top, bottom, ...)
 │   ├── character/   body, hair, eyes, mouth, ear, nose
 │   └── ui/
 └── export/          builds (ignored by Git)
@@ -196,7 +196,7 @@ Handmade and digitized.
 8. Shoes
 9. Bottom
 10. Top
-11. Complete outfit (replaces the bottom and top, showing a preset, editable combination)
+11. Coat
 12. Accessories
 
 **Tools:** Krita, paint.net, scanner, Canva, and traditional drawing materials.

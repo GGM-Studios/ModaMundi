@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DadosPeca" format=3]
+
+[ext_resource type="Script" path="res://src/data/dados_peca.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "asia/inferior/vestido_baixo_teste_01"
+nome_chave = "PECA_ASIA_INFERIOR_VESTIDO_BAIXO_TESTE_01_NOME"
+regiao = &"asia"
+tipo = 1
+subtipo = &"saia"
+camada = 8
+caminho_arte = "res://assets/pecas/asia/inferior/vestido_baixo_teste_01.webp"
+textura = ""
+descricao_chave = "PECA_ASIA_INFERIOR_VESTIDO_BAIXO_TESTE_01_DESC"
+preco_fama = 10
+desbloqueada_inicial = false

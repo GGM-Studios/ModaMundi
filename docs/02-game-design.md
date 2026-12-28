@@ -41,6 +41,7 @@ Exemplos: ter amarelo na roupa; ou uma peça da Ásia, uma da América Latina e 
 Regras:
 - O resultado é objetivo: cada item está cumprido ou não, e todos precisam estar cumpridos.
 - Cor e textura valem em qualquer peça, a menos que o requisito indique uma peça ou tipo.
+- Uma mesma peça pode cumprir mais de um requisito.
 - O jogador só entrega quando o checklist está completo **[PROPOSTA]**.
 - Todo pedido deve ser possível com as peças disponíveis naquele ponto do jogo. Mantenha uma planilha pedido × peças necessárias.
 

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DadosPedido" format=3]
+
+[ext_resource type="Script" path="res://src/data/dados_pedido.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/requisito.gd" id="2"]
+
+[sub_resource type="Resource" id="r0"]
+script = ExtResource("2")
+descricao_chave = "REQ_TESTE_ESPECIFICO_0"
+regiao = &"asia"
+
+[sub_resource type="Resource" id="r1"]
+script = ExtResource("2")
+descricao_chave = "REQ_TESTE_ESPECIFICO_1"
+regiao = &"america_latina"
+
+[sub_resource type="Resource" id="r2"]
+script = ExtResource("2")
+descricao_chave = "REQ_TESTE_ESPECIFICO_2"
+regiao_textura = &"norte_africa"
+
+[resource]
+script = ExtResource("1")
+id = "teste_especifico"
+tipo = 0
+regiao = &"asia"
+fala_chave = "PEDIDO_TESTE_ESPECIFICO_FALA"
+requisitos = Array[ExtResource("2")]([SubResource("r0"), SubResource("r1"), SubResource("r2")])
+recompensa_fama = 10

@@ -35,7 +35,7 @@
 | `libera_apos` | Array | Pedidos que precisam estar concluídos |
 
 ## Requisito **[PROPOSTA]**
-Campos opcionais: `tipo`, `subtipo`, `regiao`, `cor`, `textura`, `regiao_textura`. Os campos preenchidos de um requisito valem para a mesma peça. Requisitos diferentes podem ser cumpridos por peças diferentes. Uma mesma peça pode cumprir mais de um? **[A DEFINIR]**
+Campos opcionais: `tipo`, `subtipo`, `regiao`, `cor`, `textura`, `regiao_textura`. Os campos preenchidos de um requisito valem para a mesma peça. Requisitos diferentes podem ser cumpridos por peças diferentes. Uma mesma peça pode cumprir mais de um requisito.
 
 ## Save
 O progresso fica em um arquivo JSON em `user://`. Na Web, o Godot guarda `user://` no IndexedDB do navegador.
