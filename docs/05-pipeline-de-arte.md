@@ -10,7 +10,7 @@ A arte é feita à mão em papel e digitalizada. Este documento é a ficha técn
 5. **Tratamento:** limpar fundo, tornar transparente, converter para tons de cinza, ajustar contraste.
 6. **Exportação:** WebP transparente **[DECIDIDO]**.
 7. **Nomeação e pasta:** ver abaixo.
-8. **Cadastro:** criar o `ItemData` ([04](04-dados-e-save.md)).
+8. **Cadastro:** criar o `DadosPeca` ([04](04-dados-e-save.md)).
 9. **Teste:** colocar no ateliê e conferir alinhamento, cor e textura.
 
 ## Alinhamento (o ponto mais crítico)
@@ -37,11 +37,11 @@ O jogo aplica cor e textura por shader. Por isso a peça é desenhada em cinza.
 | 5 | Boca | |
 | 6 | Nariz | |
 | 7 | Olhos | |
-| 8 | Sapato | |
-| 9 | Inferior | Calça, saia |
+| 8 | Calçado | |
+| 9 | Inferior | Calça, saia, short |
 | 10 | Superior | Camisa, blusa |
-| 11 | Look completo | Substitui inferior e superior |
-| 12 | Acessórios | |
+| 11 | Casaco | Casacos, moletons, ternos, sobretudos |
+| 12 | Acessório | |
 
 Peças que passam por trás do corpo (capa, gola, cabelo comprido) precisam de duas imagens, uma para frente e outra para trás **[A DEFINIR como tratar]**.
 
@@ -52,45 +52,42 @@ Peças que passam por trás do corpo (capa, gola, cabelo comprido) precisam de d
 - **Memória:** na memória de vídeo, cada camada de 1488×2104 ocupa cerca de 12,5 MB (1488 × 2104 × 4 bytes). Por isso só se carrega a peça quando selecionada.
 
 ## Pastas e nomes
-Separadas por região, depois por tipo de peça **[DECIDIDO]**.
+Separadas por região, depois por tipo de peça **[DECIDIDO]**. A região não se repete no nome.
 
 ```
-assets/pieces/
-├── america-do-norte/
+assets/pecas/
+├── america_norte/
 │   ├── superior/
 │   ├── inferior/
-│   ├── look-completo/
-│   ├── sapato/
+│   ├── casaco/
+│   ├── calcado/
 │   └── acessorio/
-├── america-latina/
-├── norte-da-africa/
-├── sul-da-africa/
+├── america_latina/
+├── norte_africa/
+├── sul_africa/
 ├── asia/
 └── oceania/
 ```
 
-Nome do arquivo **[PROPOSTA]**: `<regiao>_<tipo>_<nn>_<nome>.webp`, em minúsculas, sem acento e sem espaço. Ex.: `asia_superior_01_kimono.webp`. O ícone da grade usa o mesmo nome com `_icon`.
+Nome **[PROPOSTA]**: `<peca>_<variante>_<nn>.webp`, em minúsculas, sem acento e sem espaço. Ex.: `asia/superior/camisa_lisa_01.webp`. O ícone usa o mesmo nome com `_icone`. O ID é o caminho (`asia/superior/camisa_lisa_01`), e os `.tres` seguem as mesmas pastas.
 
 ## Shader de cor e textura **[PROPOSTA, validar no protótipo]**
 ```glsl
 shader_type canvas_item;
-uniform vec4 tint : source_color = vec4(1.0);
-uniform sampler2D pattern : source_color, repeat_enable;
-uniform float pattern_mix : hint_range(0.0, 1.0) = 0.0;
-uniform vec2 pattern_scale = vec2(4.0);
+uniform vec4 cor : source_color = vec4(1.0);
+uniform sampler2D textura : source_color, repeat_enable;
+uniform float mistura_textura : hint_range(0.0, 1.0) = 0.0;
+uniform vec2 escala_textura = vec2(4.0);
 
 void fragment() {
     vec4 base = texture(TEXTURE, UV);
-    vec3 col = base.rgb * tint.rgb;
-    vec3 pat = texture(pattern, UV * pattern_scale).rgb;
-    col = mix(col, col * pat, pattern_mix);
+    vec3 col = base.rgb * cor.rgb;
+    vec3 padrao = texture(textura, UV * escala_textura).rgb;
+    col = mix(col, col * padrao, mistura_textura);
     COLOR = vec4(col, base.a);
 }
 ```
 A textura é recortada pela transparência da peça (o alfa vem da base).
-
-## Forma
-Variantes da peça são arquivos extras (por exemplo, manga curta e longa). Cada uma é um desenho a mais, então o custo é alto. Decida o número por peça **[A CONFIRMAR]**.
 
 ## Personagem
 - Um corpo base.

@@ -2,11 +2,16 @@ class_name DataLibrary
 extends RefCounted
 
 const ITEMS_DIR := "res://data/items"
+const OUTFITS_DIR := "res://data/outfits"
 const REQUESTS_DIR := "res://data/requests"
 
 
 static func load_items() -> Dictionary:
 	return _load_dir(ITEMS_DIR, func(res: Resource) -> bool: return res is ItemData)
+
+
+static func load_outfits() -> Dictionary:
+	return _load_dir(OUTFITS_DIR, func(res: Resource) -> bool: return res is OutfitData)
 
 
 static func load_requests() -> Dictionary:

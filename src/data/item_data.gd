@@ -3,7 +3,7 @@ extends Resource
 
 enum Type { SHIRT, PANTS, SKIRT, DRESS, SHOES, ACCESSORY }
 # Ordem das camadas do AGENTS.md, de trás para frente. O valor define o desenho.
-enum Layer { HAIR_BACK, BODY, EAR, HAIR_FRONT, MOUTH, NOSE, EYES, SHOES, BOTTOM, TOP, FULL_LOOK, ACCESSORY }
+enum Layer { HAIR_BACK, BODY, EAR, HAIR_FRONT, MOUTH, NOSE, EYES, SHOES, BOTTOM, TOP, ACCESSORY }
 
 @export var id: StringName
 @export var name_key: String

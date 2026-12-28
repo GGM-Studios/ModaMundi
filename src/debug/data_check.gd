@@ -1,20 +1,26 @@
 extends Control
-# Cena de teste: lista os dados e desenha as peças desbloqueadas.
+# Cena de teste: lista os dados, veste as peças liberadas e testa o vestido.
+
+var _items: Dictionary
+var _look := Look.new()
+var _art := Control.new()
 
 
 func _ready() -> void:
-	var items := DataLibrary.load_items()
+	_items = DataLibrary.load_items()
+	var outfits := DataLibrary.load_outfits()
 	var requests := DataLibrary.load_requests()
-	var lines: PackedStringArray = ["items: %d | requests: %d" % [items.size(), requests.size()]]
+	var lines: PackedStringArray = ["items: %d | outfits: %d | requests: %d" % [_items.size(), outfits.size(), requests.size()]]
 
-	var sorted := items.values()
-	sorted.sort_custom(func(a: ItemData, b: ItemData) -> bool: return a.layer < b.layer)
-	for item: ItemData in sorted:
+	_art.set_anchors_preset(Control.PRESET_FULL_RECT)
+	add_child(_art)
+	for item: ItemData in _items.values():
 		lines.append("%s | %s" % [item.id, tr(item.name_key)])
 		if item.unlocked:
-			_add_art(item.art_path)
+			_look.wear(item)
 	for request: RequestData in requests.values():
 		lines.append("%s | %s" % [request.id, tr(request.dialog_key)])
+	_draw_look()
 
 	var label := Label.new()
 	label.text = "\n".join(lines)
@@ -22,11 +28,23 @@ func _ready() -> void:
 	add_child(label)
 	print(label.text)
 
+	var button := Button.new()
+	button.text = tr("DEBUG_WEAR_DRESS")
+	button.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT)
+	button.pressed.connect(func() -> void:
+		_look.wear_outfit(outfits[&"ph_dress"], _items)
+		_draw_look())
+	add_child(button)
 
-func _add_art(path: String) -> void:
-	var art := TextureRect.new()
-	art.texture = load(path)
-	art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	art.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	art.set_anchors_preset(Control.PRESET_FULL_RECT)
-	add_child(art)
+
+# Só carrega a arte das peças vestidas.
+func _draw_look() -> void:
+	for child in _art.get_children():
+		child.queue_free()
+	for item: ItemData in _look.sorted_pieces():
+		var rect := TextureRect.new()
+		rect.texture = load(item.art_path)
+		rect.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		rect.set_anchors_preset(Control.PRESET_FULL_RECT)
+		_art.add_child(rect)

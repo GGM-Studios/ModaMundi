@@ -12,9 +12,9 @@ Idiomas: **português (pt_BR) primeiro, inglês (en) depois** **[DECIDIDO]**.
 | Tipo | Padrão | Exemplo |
 |---|---|---|
 | Interface | `UI_<TELA>_<ELEMENTO>` | `UI_MENU_PLAY` |
-| Peça (nome) | `ITEM_<ID>_NAME` | `ITEM_ASIA_TOP_01_NAME` |
-| Peça (descrição) | `ITEM_<ID>_DESC` | `ITEM_ASIA_TOP_01_DESC` |
-| Pedido (fala) | `REQUEST_<ID>_DIALOGUE` | `REQUEST_MAIN_ASIA_DIALOGUE` |
+| Peça (nome) | `PECA_<ID>_NOME` (barras do ID viram `_`) | `PECA_ASIA_SUPERIOR_CAMISA_LISA_01_NOME` |
+| Peça (descrição) | `PECA_<ID>_DESC` | `PECA_ASIA_SUPERIOR_CAMISA_LISA_01_DESC` |
+| Pedido (fala) | `PEDIDO_<ID>_FALA` | `PEDIDO_PRINCIPAL_ASIA_FALA` |
 | Região | `REGION_<ID>` | `REGION_ASIA` |
 | Interface comum | `UI_COMMON_<ELEMENTO>` | `UI_COMMON_BACK` |
 

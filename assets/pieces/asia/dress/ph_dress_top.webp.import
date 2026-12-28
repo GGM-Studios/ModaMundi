@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bg341fe5d47yf"
-path="res://.godot/imported/ph_dress.webp-1519ef9c7e35a571b7809fcf87920252.ctex"
+uid="uid://c1wiacgpoua0u"
+path="res://.godot/imported/ph_dress_top.webp-66ef2a77fdd42396133cf2b9aacd7826.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pieces/asia/dress/ph_dress.webp"
-dest_files=["res://.godot/imported/ph_dress.webp-1519ef9c7e35a571b7809fcf87920252.ctex"]
+source_file="res://assets/pieces/asia/dress/ph_dress_top.webp"
+dest_files=["res://.godot/imported/ph_dress_top.webp-66ef2a77fdd42396133cf2b9aacd7826.ctex"]
 
 [params]
 

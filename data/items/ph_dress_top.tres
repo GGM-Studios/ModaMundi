@@ -4,14 +4,14 @@
 
 [resource]
 script = ExtResource("1")
-id = &"ph_dress"
-name_key = "ITEM_PH_DRESS_NAME"
+id = &"ph_dress_top"
+name_key = "ITEM_PH_DRESS_TOP_NAME"
 region = &"asia"
 type = 3
-layer = 10
-art_path = "res://assets/pieces/asia/dress/ph_dress.webp"
+layer = 9
+art_path = "res://assets/pieces/asia/dress/ph_dress_top.webp"
 texture = &""
-description_key = "ITEM_PH_DRESS_DESC"
+description_key = "ITEM_PH_DRESS_TOP_DESC"
 culture_source = "[A PREENCHER]"
-fame_price = 20
+fame_price = 10
 unlocked = false

@@ -36,7 +36,7 @@ Consequências: interface pensada para toque, sessões curtas, nenhum dado pesso
 ## Escopo da versão 1
 **Dentro**
 - Modo livre (com criação de personagem) e modo pedidos.
-- Montagem de look por cor, textura e forma.
+- Montagem de look por cor e textura.
 - 6 coleções com 6 a 8 peças cada, com contexto cultural.
 - 6 pedidos principais (um por região) e pedidos secundários.
 - Fama como moeda e loja.

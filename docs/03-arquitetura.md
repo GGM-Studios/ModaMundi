@@ -37,7 +37,7 @@ Cenas dedicadas em `src/screens/`, que pedem navegação pelo sinal `navigate`.
 |---|---|
 | `GameState` | Fama, peças desbloqueadas, pedidos feitos, look atual |
 | `SaveManager` | Ler e gravar JSON ([04](04-dados-e-save.md)) |
-| `Catalog` | Carrega `ItemData` e `RequestData` |
+| `Catalog` | Carrega `DadosPeca`, `DadosConjunto`, `DadosTextura` e `DadosPedido` |
 | `Settings` | Idioma e volume |
 
 ## Montagem do look
@@ -45,31 +45,29 @@ O look é um dicionário: camada → escolha.
 
 ```
 look = {
-  "superior": { "item_id": "asia_top_01", "cor": "#B8523B", "textura": "tex_01" },
+  "superior": { "peca_id": "asia/superior/camisa_lisa_01", "cor": "#B8523B", "textura": "listras_01" },
   "inferior": { ... }
 }
 ```
 
-Cada camada tem um nó `Sprite2D` (ou `TextureRect`) com material de shader ([05](05-pipeline-de-arte.md)). A ordem de desenho segue a lista de camadas do jogo.
+Cada camada tem um nó `Sprite2D` (ou `TextureRect`) com material de shader ([05](05-pipeline-de-arte.md)). Vestir uma peça substitui a da mesma camada. O botão Completo veste duas peças (superior e inferior).
 
 Carregamento sob demanda:
 
 ```gdscript
-func equip(item: ItemData) -> void:
-    var tex: Texture2D = load(item.texture_path)   # só quando selecionada
-    layers[item.layer].texture = tex
+func vestir(peca: DadosPeca) -> void:
+    camadas[peca.camada].texture = load(peca.caminho_arte)  # só quando selecionada
 
-func unequip(layer: StringName) -> void:
-    layers[layer].texture = null                   # libera a referência
+func tirar(camada: StringName) -> void:
+    camadas[camada].texture = null
 ```
 
 Pontos de atenção:
 - Ícones da grade são pequenos e podem ser carregados juntos.
 - Se o `load()` travar o quadro no celular, teste carregamento em segundo plano. Em exportação Web sem threads, esse recurso pode se comportar diferente. Valide no protótipo.
-- "Look completo" substitui superior e inferior: ao equipá-lo, esconda os dois. Trate no código de montagem.
 
 ## Checagem de pedido
-`RequestChecker.check(request, look)` devolve uma lista de booleanos, um por requisito. Interface mostra o checklist marcando cada item. Entrega só ativa com tudo `true`.
+`VerificadorPedido.verificar(pedido, look)` devolve uma lista de booleanos, um por requisito. A interface marca cada item. Entrega só ativa com tudo `true`.
 
 ## Sinais principais
 `item_equipped`, `look_changed`, `request_delivered`, `fame_changed`, `item_purchased`, `save_requested`.
@@ -84,11 +82,11 @@ Pontos de atenção:
 │   ├── atelier/
 │   └── ui/
 ├── data/
-│   ├── items/      ItemData (.tres)
-│   ├── requests/     RequestData (.tres)
+│   ├── pecas/      DadosPeca (.tres)
+│   ├── requests/     DadosPedido (.tres)
 │   └── i18n/       traduções (CSV)
 ├── assets/
-│   ├── pieces/<regiao>/<tipo>/
+│   ├── pecas/<regiao>/<tipo>/
 │   ├── character/
 │   ├── patterns/   texturas para o shader
 │   └── ui/

@@ -1,31 +1,41 @@
 # 04 · Dados e salvamento
 
-## ItemData (peça) **[PROPOSTA]**
+## DadosPeca **[PROPOSTA]**
 | Campo | Tipo | Observação |
 |---|---|---|
-| `id` | String | Único, ex.: `asia_top_01` |
+| `id` | String | `<regiao>/<tipo>/<nome>`. Não muda depois de salvo |
+| `nome_chave` | String | Chave de tradução |
 | `regiao` | enum | As 6 regiões |
-| `tipo` | enum | Superior, inferior, look completo, sapato, acessório, e as peças do personagem |
+| `tipo` | enum | superior, inferior, casaco, calcado, acessorio |
+| `subtipo` | String | camisa, saia, calca, short etc. Usado nos pedidos |
 | `camada` | enum | Ver ordem em [05](05-pipeline-de-arte.md) |
-| `texture_path` | String | Caminho do WebP |
-| `icon_path` | String | Ícone da grade |
-| `formas` | Array | Variantes (arquivos), se houver |
-| `nome_key` | String | Chave de tradução |
-| `descricao_key` | String | Contexto cultural (chave) |
-| `fontes` | String | Fontes da pesquisa cultural |
+| `caminho_arte` | String | Caminho do WebP |
+| `caminho_icone` | String | Ícone da grade |
+| `textura` | String | ID da textura padrão. Vazio = lisa |
+| `descricao_chave` | String | Contexto cultural |
+| `fonte_cultural` | String | Fontes da pesquisa |
 | `preco_fama` | int | 0 se vier desbloqueada |
 | `desbloqueada_inicial` | bool | Peças do começo |
 
-## RequestData (pedido) **[PROPOSTA]**
+## DadosConjunto (botão Completo) **[PROPOSTA]**
+`id`, `nome_chave`, `superior_id`, `inferior_id`.
+
+## DadosTextura **[PROPOSTA]**
+`id`, `nome_chave`, `regiao`, `caminho_imagem`, `fonte_cultural`.
+
+## DadosPedido **[PROPOSTA]**
 | Campo | Tipo | Observação |
 |---|---|---|
 | `id` | String | |
-| `tipo` | enum | Principal ou secundário |
+| `tipo` | enum | principal ou secundario |
 | `regiao` | enum | Região onde o ícone aparece |
-| `dialogo_key` | String | Fala do cliente |
-| `requisitos` | Array | Coleção, tipo de peça, cor, textura |
+| `fala_chave` | String | Fala do cliente |
+| `requisitos` | Array[Requisito] | Todos precisam ser cumpridos |
 | `recompensa_fama` | int | |
 | `libera_apos` | Array | Pedidos que precisam estar concluídos |
+
+## Requisito **[PROPOSTA]**
+Campos opcionais: `tipo`, `subtipo`, `regiao`, `cor`, `textura`, `regiao_textura`. Os campos preenchidos de um requisito valem para a mesma peça. Requisitos diferentes podem ser cumpridos por peças diferentes. Uma mesma peça pode cumprir mais de um? **[A DEFINIR]**
 
 ## Save
 O progresso fica em um arquivo JSON em `user://`. Na Web, o Godot guarda `user://` no IndexedDB do navegador.
@@ -35,11 +45,11 @@ O progresso fica em um arquivo JSON em `user://`. Na Web, o Godot guarda `user:/
   "versao": 1,
   "idioma": "pt_BR",
   "fama": 120,
-  "pecas_desbloqueadas": ["asia_top_01", "latam_skirt_02"],
-  "pedidos_concluidos": ["main_asia"],
+  "pecas_desbloqueadas": ["asia/superior/camisa_lisa_01", "america_latina/inferior/saia_longa_01"],
+  "pedidos_concluidos": ["principal_asia"],
   "personagem": { "pele": "#D9B8A0", "olhos": "olhos_03", "boca": "boca_01" },
   "looks": [
-    { "id": "look_001", "camadas": { "superior": { "item_id": "asia_top_01", "cor": "#C2412F", "textura": "tex_01", "forma": 0 } } }
+    { "id": "look_001", "camadas": { "superior": { "peca_id": "asia/superior/camisa_lisa_01", "cor": "#C2412F", "textura": "listras_01" } } }
   ]
 }
 ```
@@ -54,9 +64,9 @@ Regras:
 Exemplo de gravação:
 
 ```gdscript
-func save_game(data: Dictionary) -> void:
+func salvar_jogo(dados: Dictionary) -> void:
     var f := FileAccess.open("user://save.json", FileAccess.WRITE)
-    f.store_string(JSON.stringify(data))
+    f.store_string(JSON.stringify(dados))
 ```
 
 ## Limites do salvamento no navegador

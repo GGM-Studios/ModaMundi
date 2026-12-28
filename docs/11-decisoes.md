@@ -24,12 +24,15 @@ Registre aqui toda decisão importante: o que foi decidido, por quê e quando. I
 | dez/2026 | Idiomas: português e depois inglês | Público brasileiro e portfólio | Decidido |
 | dez/2026 | Documentação: README para GitHub, AGENTS.md para IAs e docs/ para devs | Públicos diferentes | Decidido |
 |27/12/2026 | Menus passam de cenas separadas para uma mesa única (`Desk` + `Camera2D`). Ateliê, Balcão e Loja ficam em cenas dedicadas. | Melhor fluxo de navegação | Decidido |
+| 28/12/2026 | Identificadores e campos em português | Padronizar o projeto | Decidido |
+| 28/12/2026 | Pastas região/tipo, sem região no nome do arquivo | Evitar repetição | Decidido |
+| 28/12/2026 | Botões Superior, Inferior, Completo, Casaco, Calçado e Acessório. Peças sempre individuais | Organizar o ateliê | Decidido |
+| 28/12/2026 | Camadas: calçado < inferior < superior < casaco < acessório | Casaco por cima da camisa | Decidido |
+| 28/12/2026 | Forma proibida só em peças de roupa | Rosto pode variar | Decidido |
+| 28/12/2026 | Requisitos variam por pedido | Variedade entre clientes | Decidido |
 
 ## Pendentes
 - Hospedagem principal.
 - Licença do código e da arte.
-- Estilo visual e paleta.
 - Nome final do jogo.
-- Quantidade de formas por peça.
 - Quem revisa o conteúdo cultural.
-- Orientação da tela (retrato ou paisagem).

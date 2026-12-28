@@ -30,17 +30,19 @@ flowchart TD
 - Fluxo: diálogo rápido com o cliente, ateliê, entrega, fama, capa de revista opcional.
 
 ### Checklist do pedido
-O pedido pede um conjunto de requisitos, entre estes:
-- coleção(ões) da qual as peças devem ser;
-- tipo de peça específico (calça ou saia, camisa ou vestido);
-- cor;
-- textura.
+Cada cliente faz um pedido, com um ou mais requisitos:
+- tipo de peça (ex.: saia, calça, short, camisa);
+- cor ou tom;
+- textura ou padrão, inclusive de uma região;
+- região de origem da peça.
+
+Exemplos: ter amarelo na roupa; ou uma peça da Ásia, uma da América Latina e textura do Norte da África.
 
 Regras:
-- O resultado é objetivo: cada item está cumprido ou não.
+- O resultado é objetivo: cada item está cumprido ou não, e todos precisam estar cumpridos.
+- Cor e textura valem em qualquer peça, a menos que o requisito indique uma peça ou tipo.
 - O jogador só entrega quando o checklist está completo **[PROPOSTA]**.
 - Todo pedido deve ser possível com as peças disponíveis naquele ponto do jogo. Mantenha uma planilha pedido × peças necessárias.
-- Os pedidos devem incentivar misturar culturas, cores e padrões.
 
 ## Fama e loja
 - **Fama** é a moeda do jogo, ganha ao entregar pedidos.
@@ -50,10 +52,10 @@ Regras:
 
 ## Ateliê
 Tela principal de montagem do look.
-- Escolha de peça por categoria e por coleção.
+- Escolha de peça pelos botões Superior, Inferior, Completo, Casaco, Calçado e Acessório, e por coleção.
+- **Completo:** veste uma peça superior e uma inferior juntas. Depois cada uma é editada e substituída separadamente.
 - **Cor:** paleta de cores aplicada à peça.
-- **Textura:** padrões aplicados à peça.
-- **Forma:** variações da peça (por exemplo, comprimento ou decote) **[A CONFIRMAR quantas por peça]**.
+- **Textura:** padrões aplicados só sobre a área desenhada da peça.
 - Contexto cultural da peça, dentro do jogo, possivelmente no ateliê.
 - Ações: foto, limpar, voltar.
 

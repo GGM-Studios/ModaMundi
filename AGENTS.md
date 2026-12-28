@@ -10,10 +10,10 @@ Jogo 2D de moda (dress-up) para navegador, feito em Godot 4.8 com exportação W
 2. **Sem telemetria, login ou envio de dados.** O save é local.
 3. **Renderer Compatibility.** Não use recursos que não rodam em Web.
 4. **Texto de interface só via `tr()`** (CSV de traduções pt_BR e en). Sem string fixa na UI.
-5. **Não invente assets.** Sem arte, use placeholder (forma colorida, em cores suaves) com o mesmo `ItemData`.
+5. **Não invente assets.** Sem arte, use placeholder (forma colorida, em cores suaves) com o mesmo `DadosPeca`.
 6. **Conteúdo cultural é sensível.** Não invente descrição, origem ou significado de peça. Use `[A PREENCHER]` e peça fonte.
 7. **Não adicione dependências ou addons** sem pedir.
-8. **Sem "forma".** O CTF do projeto é só **cor e textura**. Não crie opção de forma (formato de rosto, formato de peça) no ateliê, nos dados, no save ou na loja.
+8. **Sem "forma" nas roupas.** Peças de roupa só mudam **cor e textura**: sem variação de forma no ateliê, nos dados, no save ou na loja. Elementos do rosto e do personagem podem variar de forma.
 
 ## Modos
 - **Livre:** monta personagem (cor, olhos, boca, orelhas etc.), ateliê, foto e galeria.
@@ -46,19 +46,25 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - Orientação da tela no celular: paisagem.
 
 ## Coleções
-6 coleções, 6 a 8 peças cada: América do Norte, América Latina, Norte da África, Sul da África, Ásia, Oceânia. O jogo deve funcionar com qualquer número de coleções completas (dados vêm de `ItemData`).
+6 coleções, 6 a 8 peças cada: América do Norte, América Latina, Norte da África, Sul da África, Ásia, Oceânia. O jogo deve funcionar com qualquer número de coleções completas (dados vêm de `DadosPeca`).
 
 ## Arte e camadas
 - Peças desenhadas à mão, escaneadas, **em tons de cinza**. Cor e textura entram por shader.
 - Canvas: 1488×2104 px, fundo transparente. É a folha escaneada (1654×2339) cortada a 90%, sem redimensionar. Todas as peças no mesmo canvas, posição (0,0). Sem ajuste por peça.
 - Formato: WebP transparente.
-- Ordem das camadas, de trás para frente: cabelo trás, corpo, orelha, cabelo frente, boca, nariz, olhos, sapato, inferior, superior, look completo (opção que substitui inferior e superior exibindo uma combinação predeterminada e editável), acessórios.
+- Ordem das camadas, de trás para frente: cabelo trás, corpo, orelha, cabelo frente, boca, nariz, olhos, calçado, inferior, superior, casaco, acessório.
+- **Botões de roupa:** Superior, Inferior, Completo (veste uma peça superior e uma inferior juntas), Casaco (também moletons, ternos, sobretudos etc.), Calçado e Acessório. Depois de vestidas, as peças são individuais: cada uma é editada e substituída separadamente.
+- **Cor e textura:** a textura (padrão ou estampa) é aplicada sobre a área desenhada da peça e nunca passa para a área transparente.
 - **Memória:** WebP reduz arquivo, mas cada camada ainda vale cerca de 12,5 MB de VRAM. Carregue a peça só quando for selecionada, mais os ícones. Nunca carregue todas.
-- Pastas: `assets/pieces/<regiao>/<tipo>/`. Nomes: `[A DEFINIR]`.
+- Pastas: `assets/pecas/<regiao>/<tipo>/`, sem região no nome do arquivo. Nome: `<peca>_<variante>_<nn>.webp`. ID: `<regiao>/<tipo>/<nome>`. Detalhes em `docs/05-pipeline-de-arte.md`.
 
 ## Dados `[PROPOSTA]`
-`ItemData` (Resource): `id`, `nome` (chave de tradução), `regiao`, `tipo`, `camada`, `textura`, `descricao` (chave), `fonte_cultural`, `preco_fama`, `desbloqueada`.
-`Pedido`: `id`, `tipo` (principal ou secundário), `regiao`, `dialogo` (chave), `requisitos` (coleção, tipo, cor, textura), `recompensa_fama`.
+`DadosPeca`, `DadosConjunto`, `DadosTextura`, `DadosPedido` e `Requisito` (Resources). Campos em `docs/04-dados-e-save.md`.
+
+## Pedidos
+- Cada cliente faz um pedido, com um ou mais requisitos. Todos precisam ser cumpridos.
+- Um requisito pode ser amplo (ter amarelo na roupa) ou específico (peça da Ásia, peça da América Latina, textura do Norte da África).
+- Cor e textura valem em qualquer peça, a menos que o requisito indique uma peça ou tipo (ex.: um acessório).
 
 ## Save
 - JSON em `user://` (IndexedDB na Web). Campo `versao` obrigatório.
@@ -68,10 +74,10 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - No mobile, deve haver backup por arquivo ou código: `[A CONFIRMAR]`.
 
 ## Estrutura
-`src/` cenas e scripts · `data/` ItemData, pedidos, textos · `assets/` arte · `docs/` documentação para devs (comece por `docs/README.md`) · `export/` builds (fora do Git). `[PROPOSTA]`
+`src/` cenas e scripts · `data/` DadosPeca, pedidos, textos · `assets/` arte · `docs/` documentação para devs (comece por `docs/README.md`) · `export/` builds (fora do Git). `[PROPOSTA]`
 
 ## Convenções
-- Código e identificadores em inglês. Textos de jogo em chaves traduzíveis.
+- Todos os identificadores e campos em **português**, sem acento (`regiao`, `calcado`). Nomes da própria Godot ficam como são. Textos de jogo em chaves traduzíveis.
 - **Arquitetura de Cenas:** Os menus operam em uma cena única (`Desk`) com `Camera2D` navegando entre subcenas. Ao iniciar o gameplay (**Modo livre**, **Pedidos** ou **Loja**), o gerenciador (`Main` ou autoload) faz a transição para a cena correspondente de jogo (Ateliê/Balcão ou Loja).
 - Seção não carrega arte pesada ao entrar: peças só quando selecionadas (ver Memória).
 - Mudanças pequenas e testáveis. Teste no navegador e no celular antes de dar por pronto.
@@ -87,7 +93,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 5. **Se sobrar tempo:** capa de revista editável e opcional (o jogador pode salvar o look na galeria sem passar por ela), reações (💓 👍 😝 😄), efeitos sonoros e visuais.
 
 ## Fora do escopo
-Telemetria, login, ranking e nota, forma (formato de rosto ou de peça), gerador procedural de pedidos.
+Telemetria, login, ranking e nota, forma de peças de roupa, gerador procedural de pedidos.
 
 ## Pendências (não invente)
 Nome final, licenças, como a arte da interface será feita e entrará no jogo, detalhes do fichário, nomes de arquivo, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.

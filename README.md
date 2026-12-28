@@ -64,7 +64,7 @@ Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateli�
 
 - **6 pedidos principais** (estrela dourada), um por região.
 - **Pedidos secundários** (estrela azul), liberados depois dos principais.
-- **Checklist:** coleção(ões), tipo de peça (calça ou saia, camisa ou vestido), cor e textura.
+- **Checklist:** varia por pedido e pode combinar tipo de peça, cor, textura e região de origem.
 - A graça está em misturar peças de culturas, cores e padrões diferentes.
 
 ### Fama e loja
@@ -75,7 +75,7 @@ Montagem do look com **cor e textura**. O contexto cultural de cada peça aparec
 
 - O manequim fica centralizado, sobre um papel com textura ou uma tela.
 - À esquerda ficam as opções de edição do corpo (só no Modo Livre).
-- À direita ficam as roupas (nos dois modos), apresentadas como notas de um fichário ou algo do gênero.
+- À direita ficam as roupas (nos dois modos), em um fichário com os botões Superior, Inferior, Completo, Casaco, Calçado e Acessório.
 
 ### Visual e navegação
 Os menus iniciais ficam em uma única mesa de trabalho artesanal, onde folhas, documentos e materiais de arte estão espalhados. A navegação entre eles lembra a de *The Binding of Isaac: Rebirth*: uma câmera se move suavemente de seção em seção (Tela inicial, Menu, Jogar, Galeria, Opções e Sobre/Créditos).
@@ -121,7 +121,7 @@ Captura do look, download em PNG e galeria dos looks salvos.
 
 **Fora do escopo**
 - Telemetria
-- Forma (formato de rosto ou de peça)
+- Forma das peças de roupa
 - Cadastro e login
 - Notas, rankings e avaliação
 
@@ -144,7 +144,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 - **Navegação:** cena de mesa (`Desk`) com `Camera2D` para os menus iniciais, transitando para cenas dedicadas de gameplay (Ateliê/Balcão e Loja).
 - **Salvamento:** JSON em `user://` (IndexedDB no navegador)
 - **Cor e textura:** shader sobre peças em tons de cinza
-- **Dados das peças:** `ItemData` (Resource do Godot) `[A CONFIRMAR]`
+- **Dados das peças:** Resources do Godot (`DadosPeca`) `[PROPOSTA]`
 - **Dependências e plugins:** [A PREENCHER]
 
 ### Como rodar
@@ -165,9 +165,9 @@ Navegadores e aparelhos testados: [A PREENCHER].
 ├── AGENTS.md
 ├── docs/            documentação para desenvolvedores
 ├── src/             cenas e scripts
-├── data/            ItemData, pedidos e textos
+├── data/            DadosPeca, pedidos e textos
 ├── assets/
-│   ├── pieces/      <regiao>/<tipo>/ (superior, inferior, ...)
+│   ├── pecas/       <regiao>/<tipo>/ (superior, inferior, ...)
 │   ├── character/   corpo, cabelo, olhos, boca, orelha, nariz
 │   └── ui/
 └── export/          builds (fora do Git)
@@ -193,11 +193,11 @@ Feita à mão e digitalizada.
 5. Boca
 6. Nariz
 7. Olhos
-8. Sapato
+8. Calçado
 9. Inferior
 10. Superior
-11. Look completo (opção que substitui inferior e superior exibindo uma combinação predeterminada e editável)
-12. Acessórios
+11. Casaco
+12. Acessório
 
 **Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
 

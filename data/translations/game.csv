@@ -5,6 +5,10 @@ ITEM_PH_SKIRT_NAME,Saia (teste),Test skirt
 ITEM_PH_SKIRT_DESC,[A PREENCHER],[A PREENCHER]
 ITEM_PH_PANTS_NAME,Calça (teste),Test pants
 ITEM_PH_PANTS_DESC,[A PREENCHER],[A PREENCHER]
-ITEM_PH_DRESS_NAME,Vestido (teste),Test dress
-ITEM_PH_DRESS_DESC,[A PREENCHER],[A PREENCHER]
 REQUEST_TEST_01_DIALOG,"Pedido de teste: saia da América Latina, com verde e listras.","Test request: a Latin American skirt, with green and stripes."
+ITEM_PH_DRESS_TOP_NAME,Vestido - parte de cima (teste),Test dress top
+ITEM_PH_DRESS_TOP_DESC,[A PREENCHER],[A PREENCHER]
+ITEM_PH_DRESS_BOTTOM_NAME,Vestido - parte de baixo (teste),Test dress bottom
+ITEM_PH_DRESS_BOTTOM_DESC,[A PREENCHER],[A PREENCHER]
+OUTFIT_PH_DRESS_NAME,Vestido (teste),Test dress
+DEBUG_WEAR_DRESS,Vestir vestido,Wear dress

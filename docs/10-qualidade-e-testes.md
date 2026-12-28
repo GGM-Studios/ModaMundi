@@ -30,7 +30,7 @@
 - Rotação e tamanho de tela.
 - Todos os pedidos podem ser concluídos com as peças disponíveis.
 - Textos cabem nos botões nos dois idiomas.
-- Cores, textura e forma aplicam corretamente em todas as peças.
+- Cor e textura aplicam corretamente em todas as peças, sem passar para a área transparente.
 
 ## Orçamento de desempenho **[A DEFINIR]**
 - Tempo de carregamento aceitável em 4G: ___ s
