@@ -41,12 +41,11 @@ Consequências: interface pensada para toque, sessões curtas, nenhum dado pesso
 - 6 pedidos principais (um por região) e pedidos secundários.
 - Fama como moeda e loja.
 - Foto com download de PNG e galeria.
-- Capa de revista opcional, nos dois modos (versão simples).
 - Salvamento local.
 - Português e inglês.
 
 **Se sobrar tempo**
-- Capa de revista editável: texto, cores, filtros e stickers.
+- Capa de revista opcional e editável, nos dois modos: texto, cores, filtros e stickers.
 - Opção de compartilhamento via apps
 - Reações ao vestir (💓 👍 😝 😄).
 - Efeitos sonoros e visuais.

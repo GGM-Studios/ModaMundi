@@ -43,6 +43,10 @@ O jogo aplica cor e textura por shader. Por isso a peça é desenhada em cinza.
 | 11 | Casaco | Casacos, moletons, ternos, sobretudos |
 | 12 | Acessório | |
 
+No código, é o enum `Camada` em `src/data/dados_peca.gd` (0 = cabelo trás, 11 = acessório). Cada `DadosPeca` informa a sua em `camada`. Mudou a ordem? Atualize o enum, os `.tres` (guardam o número), este documento, o AGENTS.md e os README.
+
+A pasta `assets/personagem/cabeca/` não tem camada com esse nome. Se é a arte da camada Corpo: **[A CONFIRMAR]**.
+
 Peças que passam por trás do corpo (capa, gola, cabelo comprido) precisam de duas imagens, uma para frente e outra para trás **[A DEFINIR como tratar]**.
 
 ## Formato do arquivo
@@ -90,6 +94,8 @@ void fragment() {
 A textura é recortada pela transparência da peça (o alfa vem da base).
 
 ## Personagem
+Arte em `assets/personagem/`, hoje só com imagens provisórias.
+
 - Um corpo base.
 - Variações por camada: cabelo, orelha, boca, nariz, olhos.
 - Pele: tom aplicado ao corpo e às orelhas pelo shader.

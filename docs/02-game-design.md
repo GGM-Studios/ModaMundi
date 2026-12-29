@@ -47,7 +47,7 @@ Regras:
 
 ## Fama e loja
 - **Fama** é a moeda do jogo, ganha ao entregar pedidos.
-- Na loja, compra-se peças de roupa, acessórios e, talvez, formatos de rosto e tons de pele.
+- Na loja, compra-se peças de roupa, acessórios e, possivelmente, tons de pele.
 - Valores de fama e preços: **[A PREENCHER]**. Defina em planilha e teste com pessoas.
 - Nunca mostrar fama como ranking ou comparação entre jogadores.
 
@@ -65,7 +65,7 @@ Tela principal de montagem do look.
 - Galeria com os looks guardados: abrir no ateliê, baixar, apagar.
 
 ## Capa de revista
-- Opcional, nos dois modos.
+- Só se sobrar tempo. Opcional para o jogador, nos dois modos.
 - Versão base: o look dentro de uma moldura de revista **[A CONFIRMAR]**.
 - Se sobrar tempo: texto, cores, filtros e stickers.
 

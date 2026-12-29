@@ -4,7 +4,7 @@ Idiomas: **português (pt_BR) primeiro, inglês (en) depois** **[DECIDIDO]**.
 
 ## Regras
 - Todo texto de interface usa `tr("CHAVE")`. Nenhum texto fixo no código ou nas cenas.
-- Traduções em CSV, importadas pelo Godot. Menus: `data/traducoes/mesa.csv`. Local das demais: `data/traducoes/jogo.csv` **[PROPOSTA]**.
+- Traduções em CSV, importadas pelo Godot. Menus: `data/traducoes/mesa.csv`. Demais textos: `data/traducoes/jogo.csv`.
 - Idioma padrão: pt_BR. Opção de trocar em `Opcoes`. O idioma escolhido entra no save.
 - **Sem texto dentro das imagens.** Texto na arte não é traduzível. Letras de capa de revista são geradas no jogo.
 
@@ -17,6 +17,8 @@ Idiomas: **português (pt_BR) primeiro, inglês (en) depois** **[DECIDIDO]**.
 | Pedido (fala) | `PEDIDO_<ID>_FALA` | `PEDIDO_PRINCIPAL_ASIA_FALA` |
 | Região | `REGION_<ID>` | `REGION_ASIA` |
 | Interface comum | `IU_COMUM_<ELEMENTO>` | `IU_COMUM_BACK` |
+
+As chaves `TELA_MODO_LIVRE` e `TELA_MODO_PEDIDOS` ainda não seguem o padrão.
 
 ## Formato do CSV
 ```

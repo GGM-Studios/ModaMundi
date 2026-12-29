@@ -58,7 +58,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - **Memória:** WebP reduz arquivo, mas cada camada ainda vale cerca de 12,5 MB de VRAM. Carregue a peça só quando for selecionada, mais os ícones. Nunca carregue todas.
 - Pastas: `assets/pecas/<regiao>/<tipo>/`, sem região no nome do arquivo. Nome: `<peca>_<variante>_<nn>.webp`. ID: `<regiao>/<tipo>/<nome>`. Detalhes em `docs/05-pipeline-de-arte.md`.
 
-## Dados `[PROPOSTA]`
+## Dados
 `DadosPeca`, `DadosConjunto`, `DadosTextura`, `DadosPedido` e `Requisito` (Resources). Campos em `docs/04-dados-e-save.md`.
 
 ## Pedidos
@@ -74,7 +74,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - No mobile, deve haver backup por arquivo ou código: `[A CONFIRMAR]`.
 
 ## Estrutura
-`src/` cenas e scripts · `data/` DadosPeca, pedidos, textos · `assets/` arte · `docs/` documentação para devs (comece por `docs/README.md`) · `export/` builds (fora do Git). `[PROPOSTA]`
+`src/` cenas e scripts (`mesa/`, `telas/`, `data/` classes, `teste/`) · `data/` Resources (`pecas/`, `conjuntos/`, `pedidos/`, `texturas/`) e `traducoes/` · `assets/` arte (`pecas/`, `personagem/`, `interface/`) · `docs/` documentação para devs (comece por `docs/README.md`) · `export/` builds (fora do Git). Árvore completa em `docs/03-arquitetura.md`.
 
 ## Convenções
 - Todos os identificadores e campos em **português**, sem acento (`regiao`, `calcado`). Exceção: as pastas principais `src/`, `data/` e `assets/`. Nomes da própria Godot ficam como são. Textos de jogo em chaves traduzíveis.

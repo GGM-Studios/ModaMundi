@@ -6,6 +6,10 @@
 1. Abra o projeto no Godot.
 2. Aperte **F5**.
 
+## Testar peças e pedidos
+1. No painel **Sistema de Arquivos**, abra `src/teste/teste_dados.tscn`.
+2. Aperte **F6** (executar a cena atual).
+
 ## Jogar no navegador (jeito mais fácil)
 1. No Godot, abra **Projeto > Exportar…** e confira se o preset **Web** existe e está como **Executável**.
 2. Feche a janela.
@@ -26,7 +30,7 @@ Para conferir: no Explorador, ative **Exibir > Mostrar > Extensões de nomes de 
 
 ## Exportar para Web
 1. No Godot, **Projeto > Exportar…**, preset **Web**.
-2. **Exportar Projeto…**, pasta `export/web`, nome `index.html`.
+2. **Exportar Projeto…**, pasta `export/web`, nome `index.html`. O preset salvo no repositório ainda aponta para `moda-maker.html`: troque o nome ao exportar.
 
 Não abra o `index.html` com duplo clique: dá o erro "Failed to fetch".
 

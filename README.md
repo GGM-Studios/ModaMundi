@@ -27,7 +27,7 @@ O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e 
 
 ## Status
 
-🚧 **Em preparação.** Desenvolvimento previsto de 20/12/2026 até a primeira semana de fevereiro de 2027 (6 semanas).
+🚧 **Em desenvolvimento.** Previsto de 20/12/2026 até a primeira semana de fevereiro de 2027 (6 semanas).
 <!--
 ## Jogue
 
@@ -144,7 +144,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 - **Navegação:** cena de mesa (`Mesa`) com `Camera2D` para os menus iniciais, transitando para cenas dedicadas de gameplay (Ateliê/Balcão e Loja).
 - **Salvamento:** JSON em `user://` (IndexedDB no navegador)
 - **Cor e textura:** shader sobre peças em tons de cinza
-- **Dados das peças:** Resources do Godot (`DadosPeca`) `[PROPOSTA]`
+- **Dados das peças:** Resources do Godot (`DadosPeca`)
 - **Dependências e plugins:** [A PREENCHER]
 
 ### Como rodar
@@ -155,22 +155,31 @@ Navegadores e aparelhos testados: [A PREENCHER].
 4. Para jogar: aperte F5.
 5. Para exportar para Web: `Projeto > Exportar > Web`. Teste servindo a pasta exportada por HTTP, sem abrir o `.html` direto.
 
-### Estrutura do repositório `[PROPOSTA]`
+### Estrutura do repositório
 
 ```
 /
 ├── project.godot
-├── README.md
-├── README.en.md
-├── AGENTS.md
-├── docs/            documentação para desenvolvedores
-├── src/             cenas e scripts
-├── data/            DadosPeca, pedidos e textos
+├── export_presets.cfg
+├── README.md · README.en.md · AGENTS.md
+├── docs/               documentação para devs
+├── src/
+│   ├── principal.tscn  cena principal e troca de telas
+│   ├── mesa/           menus (mesa única e seções)
+│   ├── telas/          modo livre, pedidos e loja
+│   ├── data/           classes dos dados e checagem de pedido
+│   └── teste/          cena de teste dos dados
+├── data/
+│   ├── pecas/          <regiao>/<tipo>/*.tres
+│   ├── conjuntos/      botão Completo
+│   ├── pedidos/        DadosPedido (.tres)
+│   ├── texturas/       DadosTextura (.tres)
+│   └── traducoes/      mesa.csv, jogo.csv
 ├── assets/
-│   ├── pecas/       <regiao>/<tipo>/ (superior, inferior, ...)
-│   ├── character/   corpo, cabelo, olhos, boca, orelha, nariz
-│   └── ui/
-└── export/          builds (fora do Git)
+│   ├── pecas/          <regiao>/<tipo>/*.webp
+│   ├── personagem/     boca, cabeca, cabelo_frente, cabelo_tras, nariz, olho, orelha
+│   └── interface/      arte da interface
+└── export/             builds (fora do Git)
 ```
 
 ## Arte
@@ -199,6 +208,8 @@ Feita à mão e digitalizada.
 11. Casaco
 12. Acessório
 
+A ordem é definida pelo enum `Camada` em `src/data/dados_peca.gd`.
+
 **Ferramentas:** Krita, paint.net, scanner, Canva e material de desenho físico.
 
 Estilo visual: artesanal, clima tranquilo, cores suaves. Paleta: tons de bege (`#F2E8D5`, `#D5C2A5`), marrons (`#7D5333`, `#463020`, `#382E28`), verde oliva (`#6F7D5C`) e vermelho terracota (`#B8523B`, `#C97A63`).
@@ -223,7 +234,7 @@ Este projeto documenta o caminho, e não só o resultado.
 | Semana | Período | Foco | Registro |
 |---|---|---|---|
 | 1 | 20/12 a 26/12 | Planejamento e pré-produção | OK |
-| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | Pendente |
+| 2 | 27/12 a 02/01 | Estrutura técnica e protótipo | Em andamento |
 | 3 | 03/01 a 09/01 | Montagem de looks | [A PREENCHER] |
 | 4 | 10/01 a 16/01 | Pedidos, coleções e CT (Cor e Textura) | [A PREENCHER] |
 | 5 | 17/01 a 23/01 | Fama, loja, foto e salvamento | [A PREENCHER] |

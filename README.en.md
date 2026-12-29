@@ -27,7 +27,7 @@ The project also serves as a **portfolio** for game development and fashion desi
 
 ## Status
 
-🚧 **In preparation.** Development is scheduled to run from 12/20/2026 through the first week of February 2027 (6 weeks).
+🚧 **In development.** Scheduled to run from 12/20/2026 through the first week of February 2027 (6 weeks).
 <!--
 ## Play Now
 
@@ -75,7 +75,7 @@ Putting together an outfit with **color and texture**. The cultural context of e
 
 - The mannequin is centered on a sheet of textured paper or a canvas.
 - Body customization options are on the left (Free Mode only).
-- Clothes are on the right (in both modes), presented like pages in a binder or something similar.
+- Clothes are on the right (in both modes), in a binder with the buttons Top, Bottom, Complete, Coat, Shoes and Accessory.
 
 ### Visual design and navigation
 The opening menus are arranged on a single craft worktable, with papers, documents, and art supplies scattered across it. Navigating between them is reminiscent of *The Binding of Isaac: Rebirth*: the camera moves smoothly from section to section (Home, Menu, Play, Gallery, Options, and About/Credits).
@@ -141,10 +141,10 @@ Tested browsers and devices: [TO BE FILLED IN].
 - **Export:** Web (HTML5), Android, and iOS (if possible)
 - **Hosting:** Vercel or Cloudflare, and itch.io
 - **Renderer:** Compatibility (required for Web)
-- **Navigation:** table scene (`Desk`) with `Camera2D` for the initial menus, transitioning to dedicated gameplay scenes (Atelier/Counter and Shop).
+- **Navigation:** desk scene (`Mesa`) with `Camera2D` for the initial menus, transitioning to dedicated gameplay scenes (Atelier/Counter and Shop).
 - **Saving:** JSON in `user://` (IndexedDB in the browser)
 - **Color and texture:** shader applied to grayscale items
-- **Item data:** `ItemData` (Godot Resource) `[TO BE CONFIRMED]`
+- **Item data:** `DadosPeca` (Godot Resource)
 - **Dependencies and plugins:** [TO BE FILLED IN]
 
 ### How to run
@@ -155,22 +155,31 @@ Tested browsers and devices: [TO BE FILLED IN].
 4. To play: press F5.
 5. To export for Web: `Project > Export > Web`. Test by serving the exported folder over HTTP; don't open the `.html` directly.
 
-### Repository structure `[PROPOSAL]`
+### Repository structure
 
 ```
 /
 ├── project.godot
-├── README.md
-├── README.en.md
-├── AGENTS.md
-├── docs/            developer documentation
-├── src/             scenes and scripts
-├── data/            ItemData, requests, and texts
+├── export_presets.cfg
+├── README.md · README.en.md · AGENTS.md
+├── docs/               developer documentation
+├── src/
+│   ├── principal.tscn  main scene and screen switching
+│   ├── mesa/           menus (single desk and sections)
+│   ├── telas/          free mode, requests and shop
+│   ├── data/           data classes and request checking
+│   └── teste/          data test scene
+├── data/
+│   ├── pecas/          <regiao>/<tipo>/*.tres
+│   ├── conjuntos/      Complete button
+│   ├── pedidos/        DadosPedido (.tres)
+│   ├── texturas/       DadosTextura (.tres)
+│   └── traducoes/      mesa.csv, jogo.csv
 ├── assets/
-│   ├── pecas/       <regiao>/<type>/ (top, bottom, ...)
-│   ├── character/   body, hair, eyes, mouth, ear, nose
-│   └── ui/
-└── export/          builds (ignored by Git)
+│   ├── pecas/          <regiao>/<tipo>/*.webp
+│   ├── personagem/     boca, cabeca, cabelo_frente, cabelo_tras, nariz, olho, orelha
+│   └── interface/      interface art
+└── export/             builds (ignored by Git)
 ```
 
 ## Artwork
@@ -199,6 +208,8 @@ Handmade and digitized.
 11. Coat
 12. Accessories
 
+The order is defined by the `Camada` enum in `src/data/dados_peca.gd`.
+
 **Tools:** Krita, paint.net, scanner, Canva, and traditional drawing materials.
 
 Visual style: handmade, relaxed feel, soft colors. Palette: beige tones (`#F2E8D5`, `#D5C2A5`), browns (`#7D5333`, `#463020`, `#382E28`), olive green (`#6F7D5C`), and terracotta red (`#B8523B`, `#C97A63`).
@@ -223,7 +234,7 @@ This project documents the journey, not just the end result.
 | Week | Period | Focus | Log |
 |---|---|---|---|
 | 1 | 12/20 to 12/26 | Planning and preproduction | OK |
-| 2 | 12/27 to 01/02 | Technical setup and prototype | Missing |
+| 2 | 12/27 to 01/02 | Technical setup and prototype | In progress |
 | 3 | 01/03 to 01/09 | Outfit Styling | [TO BE FILLED IN] |
 | 4 | Jan 10–16 | Requests, Collections, and CT (Color & Texture) | [TO BE FILLED IN] |
 | 5 | Jan 17–23 | Fame, shop, photos, and saving | [TO BE FILLED IN] |

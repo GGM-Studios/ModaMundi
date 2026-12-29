@@ -9,7 +9,7 @@ Início em 20/12/2026. Entrega na primeira semana de fevereiro de 2027. Datas ap
 | 2 | 27/12 a 02/01 | Estrutura técnica, ateliê base e salvamento | Equipar, trocar cor e salvar funcionam |
 | 3 | 03/01 a 09/01 | Montagem de looks, personagem, 1ª coleção | Uma coleção completa jogável |
 | 4 | 10/01 a 16/01 | Pedidos, checklist, mais coleções e textura | Pedidos principais funcionam |
-| 5 | 17/01 a 23/01 | Fama, loja, foto, galeria, capa de revista | Ciclo completo do modo pedidos |
+| 5 | 17/01 a 23/01 | Fama, loja, foto, galeria | Ciclo completo do modo pedidos |
 | 6 | 24/01 a 30/01 | Testes, correções, publicação | Versão publicada e testada |
 
 Natal e Ano Novo reduzem o ritmo nas duas primeiras semanas. Mantenha uma semana de folga se possível.
@@ -18,8 +18,8 @@ Natal e Ano Novo reduzem o ritmo nas duas primeiras semanas. Mantenha uma semana
 1. Um pedido completo com peças placeholder, fama, desbloqueio e save, rodando na Web.
 2. Ateliê com cor e textura, e personagem.
 3. Coleções reais e loja.
-4. Foto, galeria e capa de revista simples.
-5. Se sobrar tempo: capa editável, reações, efeitos.
+4. Foto (download PNG) e galeria.
+5. Se sobrar tempo: capa de revista, reações, efeitos.
 
 Regra de corte: se a arte não chegar até o fim da semana 3, congele o que existe. Entregue menos coleções, bem feitas, em vez de todas pela metade.
 
