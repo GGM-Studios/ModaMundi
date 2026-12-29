@@ -87,7 +87,7 @@ Hoje existem `navegar`, `jogo_solicitado` e `secao_solicitada`. Planejados:
 │   └── traducoes/      mesa.csv, jogo.csv
 ├── assets/
 │   ├── pecas/          <regiao>/<tipo>/*.webp
-│   ├── personagem/     boca, cabeca, cabelo_frente, cabelo_tras, nariz, olho, orelha
+│   ├── personagem/     boca, cabeca, corpo, cabelo_frente, cabelo_tras, nariz, olho, orelha
 │   └── interface/      arte da interface
 └── export/             builds (fora do Git)
 ```

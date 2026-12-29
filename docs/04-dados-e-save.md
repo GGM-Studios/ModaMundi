@@ -40,7 +40,7 @@ As classes abaixo estão implementadas em `src/data/`. Os campos ainda podem mud
 `descricao_chave` é o texto do item no checklist. Campos opcionais (vazio, ou `tipo` = -1, é ignorado): `tipo`, `subtipo`, `regiao`, `cor`, `textura`, `regiao_textura`. Os campos preenchidos de um requisito valem para a mesma peça. Requisitos diferentes podem ser cumpridos por peças diferentes. Uma mesma peça pode cumprir mais de um requisito.
 
 ## Save **[PROPOSTA, ainda não implementado]**
-Hoje o código trata `cor` como um nome (`StringName`, ex.: `amarelo`). O exemplo abaixo usa hexadecimal. Formato final: **[A DEFINIR]**.
+Por enquanto `cor` é um nome (`StringName`, ex.: `amarelo`). Os valores HEX de cada cor: **[A PREENCHER]**.
 
 O progresso fica em um arquivo JSON em `user://`. Na Web, o Godot guarda `user://` no IndexedDB do navegador.
 
@@ -53,7 +53,7 @@ O progresso fica em um arquivo JSON em `user://`. Na Web, o Godot guarda `user:/
   "pedidos_concluidos": ["principal_asia"],
   "personagem": { "pele": "#D9B8A0", "olhos": "olhos_03", "boca": "boca_01" },
   "looks": [
-    { "id": "look_001", "camadas": { "superior": { "peca_id": "asia/superior/camisa_lisa_01", "cor": "#C2412F", "textura": "listras_01" } } }
+    { "id": "look_001", "camadas": { "superior": { "peca_id": "asia/superior/camisa_lisa_01", "cor": "amarelo", "textura": "listras_01" } } }
   ]
 }
 ```

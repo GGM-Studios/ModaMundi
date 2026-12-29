@@ -3,7 +3,7 @@ extends Resource
 
 enum Tipo { SUPERIOR, INFERIOR, CASACO, CALCADO, ACESSORIO }
 # De trás para frente. O valor define a ordem de desenho.
-enum Camada { CABELO_TRAS, CORPO, ORELHA, CABELO_FRENTE, BOCA, NARIZ, OLHOS, CALCADO, INFERIOR, SUPERIOR, CASACO, ACESSORIO }
+enum Camada { CABELO_TRAS, CORPO, CABECA, ORELHA, BOCA, NARIZ, OLHOS, CABELO_FRENTE, CALCADO, INFERIOR, SUPERIOR, CASACO, ACESSORIO }
 
 @export var id: String
 @export var nome_chave: String

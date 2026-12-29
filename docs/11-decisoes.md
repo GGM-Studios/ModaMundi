@@ -30,6 +30,9 @@ Registre aqui toda decisão importante: o que foi decidido, por quê e quando. I
 | 28/12/2026 | Camadas: calçado < inferior < superior < casaco < acessório | Casaco por cima da camisa | Decidido |
 | 28/12/2026 | Forma proibida só em peças de roupa | Rosto pode variar | Decidido |
 | 28/12/2026 | Requisitos variam por pedido | Variedade entre clientes | Decidido |
+| 29/12/2026 | Cabelo da frente desenhado acima do rosto | Cobrir o rosto | Decidido |
+| 29/12/2026 | Camada Cabeça para o formato do rosto. Corpo sem variação | Não atrapalhar o encaixe das roupas | Decidido |
+| 29/12/2026 | Cor guardada por nome, por enquanto | HEX será definido depois | Provisório |
 
 ## Pendentes
 - Hospedagem principal.

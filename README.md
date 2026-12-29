@@ -177,7 +177,7 @@ Navegadores e aparelhos testados: [A PREENCHER].
 │   └── traducoes/      mesa.csv, jogo.csv
 ├── assets/
 │   ├── pecas/          <regiao>/<tipo>/*.webp
-│   ├── personagem/     boca, cabeca, cabelo_frente, cabelo_tras, nariz, olho, orelha
+│   ├── personagem/     boca, cabeca, corpo, cabelo_frente, cabelo_tras, nariz, olho, orelha
 │   └── interface/      arte da interface
 └── export/             builds (fora do Git)
 ```
@@ -197,16 +197,17 @@ Feita à mão e digitalizada.
 
 1. Cabelo (trás)
 2. Corpo
-3. Orelha
-4. Cabelo (frente)
+3. Cabeça (formato do rosto)
+4. Orelha
 5. Boca
 6. Nariz
 7. Olhos
-8. Calçado
-9. Inferior
-10. Superior
-11. Casaco
-12. Acessório
+8. Cabelo (frente)
+9. Calçado
+10. Inferior
+11. Superior
+12. Casaco
+13. Acessório
 
 A ordem é definida pelo enum `Camada` em `src/data/dados_peca.gd`.
 

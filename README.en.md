@@ -177,7 +177,7 @@ Tested browsers and devices: [TO BE FILLED IN].
 │   └── traducoes/      mesa.csv, jogo.csv
 ├── assets/
 │   ├── pecas/          <regiao>/<tipo>/*.webp
-│   ├── personagem/     boca, cabeca, cabelo_frente, cabelo_tras, nariz, olho, orelha
+│   ├── personagem/     boca, cabeca, corpo, cabelo_frente, cabelo_tras, nariz, olho, orelha
 │   └── interface/      interface art
 └── export/             builds (ignored by Git)
 ```
@@ -197,16 +197,17 @@ Handmade and digitized.
 
 1. Hair (back)
 2. Body
-3. Ear
-4. Hair (front)
+3. Head (face shape)
+4. Ear
 5. Mouth
 6. Nose
 7. Eyes
-8. Shoes
-9. Bottom
-10. Top
-11. Coat
-12. Accessories
+8. Hair (front)
+9. Shoes
+10. Bottom
+11. Top
+12. Coat
+13. Accessories
 
 The order is defined by the `Camada` enum in `src/data/dados_peca.gd`.
 

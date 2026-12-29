@@ -30,7 +30,7 @@ Para conferir: no Explorador, ative **Exibir > Mostrar > Extensões de nomes de 
 
 ## Exportar para Web
 1. No Godot, **Projeto > Exportar…**, preset **Web**.
-2. **Exportar Projeto…**, pasta `export/web`, nome `index.html`. O preset salvo no repositório ainda aponta para `moda-maker.html`: troque o nome ao exportar.
+2. **Exportar Projeto…**, pasta `export/web`, nome `index.html`.
 
 Não abra o `index.html` com duplo clique: dá o erro "Failed to fetch".
 

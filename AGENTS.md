@@ -52,7 +52,8 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - Peças desenhadas à mão, escaneadas, **em tons de cinza**. Cor e textura entram por shader.
 - Canvas: 1488×2104 px, fundo transparente. É a folha escaneada (1654×2339) cortada a 90%, sem redimensionar. Todas as peças no mesmo canvas, posição (0,0). Sem ajuste por peça.
 - Formato: WebP transparente.
-- Ordem das camadas, de trás para frente: cabelo trás, corpo, orelha, cabelo frente, boca, nariz, olhos, calçado, inferior, superior, casaco, acessório.
+- Ordem das camadas, de trás para frente: cabelo trás, corpo, cabeça (formato do rosto), orelha, boca, nariz, olhos, cabelo frente (cobre o rosto), calçado, inferior, superior, casaco, acessório.
+- **Corpo:** manequim fixo, sem variação de forma, para as roupas encaixarem. A cabeça (formato do rosto) pode variar.
 - **Botões de roupa:** Superior, Inferior, Completo (veste uma peça superior e uma inferior juntas), Casaco (também moletons, ternos, sobretudos etc.), Calçado e Acessório. Depois de vestidas, as peças são individuais: cada uma é editada e substituída separadamente.
 - **Cor e textura:** a textura (padrão ou estampa) é aplicada sobre a área desenhada da peça e nunca passa para a área transparente.
 - **Memória:** WebP reduz arquivo, mas cada camada ainda vale cerca de 12,5 MB de VRAM. Carregue a peça só quando for selecionada, mais os ícones. Nunca carregue todas.

@@ -25,27 +25,28 @@ O jogo aplica cor e textura por shader. Por isso a peça é desenhada em cinza.
 - Evite preto e branco puros: o preto não recebe cor e o branco estoura. Use valores médios **[PROPOSTA]**.
 - Sombras e dobras em cinza ficam por baixo da cor. Ótimo para volume.
 - O que **não** deve mudar de cor (bordados, detalhes fixos) precisa de decisão à parte **[A DEFINIR]**: camada separada ou aceitar que tinge.
-- Cor da pele do corpo e das orelhas também é aplicada por shader.
+- Cor da pele do corpo, da cabeça e das orelhas também é aplicada por shader.
 
 ## Camadas (de trás para frente) **[DECIDIDO]**
 | # | Camada | Observação |
 |---|---|---|
 | 1 | Cabelo (trás) | Parte que passa atrás do corpo |
-| 2 | Corpo | Tom de pele por shader |
-| 3 | Orelha | |
-| 4 | Cabelo (frente) | |
+| 2 | Corpo | Manequim fixo, sem variação de forma. Tom de pele por shader |
+| 3 | Cabeça | Formato do rosto. Pode variar |
+| 4 | Orelha | |
 | 5 | Boca | |
 | 6 | Nariz | |
 | 7 | Olhos | |
-| 8 | Calçado | |
-| 9 | Inferior | Calça, saia, short |
-| 10 | Superior | Camisa, blusa |
-| 11 | Casaco | Casacos, moletons, ternos, sobretudos |
-| 12 | Acessório | |
+| 8 | Cabelo (frente) | Cobre o rosto |
+| 9 | Calçado | |
+| 10 | Inferior | Calça, saia, short |
+| 11 | Superior | Camisa, blusa |
+| 12 | Casaco | Casacos, moletons, ternos, sobretudos |
+| 13 | Acessório | |
 
-No código, é o enum `Camada` em `src/data/dados_peca.gd` (0 = cabelo trás, 11 = acessório). Cada `DadosPeca` informa a sua em `camada`. Mudou a ordem? Atualize o enum, os `.tres` (guardam o número), este documento, o AGENTS.md e os README.
+No código, é o enum `Camada` em `src/data/dados_peca.gd` (0 = cabelo trás, 12 = acessório). Cada `DadosPeca` informa a sua em `camada`. Mudou a ordem? Atualize o enum, os `.tres` (guardam o número), este documento, o AGENTS.md e os README.
 
-A pasta `assets/personagem/cabeca/` não tem camada com esse nome. Se é a arte da camada Corpo: **[A CONFIRMAR]**.
+A arte da cabeça fica em `assets/personagem/cabeca/`. A do corpo (manequim) vai em `assets/personagem/corpo/` **[PROPOSTA]**.
 
 Peças que passam por trás do corpo (capa, gola, cabelo comprido) precisam de duas imagens, uma para frente e outra para trás **[A DEFINIR como tratar]**.
 
@@ -96,9 +97,9 @@ A textura é recortada pela transparência da peça (o alfa vem da base).
 ## Personagem
 Arte em `assets/personagem/`, hoje só com imagens provisórias.
 
-- Um corpo base.
-- Variações por camada: cabelo, orelha, boca, nariz, olhos.
-- Pele: tom aplicado ao corpo e às orelhas pelo shader.
+- Um corpo base, fixo.
+- Variações por camada: cabeça, cabelo, orelha, boca, nariz, olhos.
+- Pele: tom aplicado ao corpo, à cabeça e às orelhas pelo shader.
 - Poses e expressões: Hynak4. Elas usam o mesmo canvas e a mesma posição.
 
 ## Checklist por peça
