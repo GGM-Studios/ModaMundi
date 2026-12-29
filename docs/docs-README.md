@@ -18,6 +18,7 @@ Legenda de estado: **[DECIDIDO]** foi combinado pela equipe · **[PROPOSTA]** é
 | 10 | [Qualidade e testes](10-qualidade-e-testes.md) | Todos |
 | 11 | [Registro de decisões](11-decisoes.md) | Todos |
 | — | [Diário de desenvolvimento](processo/README.md) | Todos |
+| — | [Como rodar o projeto](como-rodar.md) | Todos |
 
 ## Como manter esta documentação
 
