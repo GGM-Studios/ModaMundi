@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byqtdcejn2vo2"
-path="res://.godot/imported/acessorio_teste_01.webp-fa8fd05159a826ff85ad14d292b09d7a.ctex"
+path="res://.godot/imported/acessorio_teste_01.webp-d1b900011c42774d0712d2d5d7e47d7f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pecas/norte_africa/acessorio/acessorio_teste_01.webp"
-dest_files=["res://.godot/imported/acessorio_teste_01.webp-fa8fd05159a826ff85ad14d292b09d7a.ctex"]
+source_file="res://assets/pecas/sul_africa/acessorio/acessorio_teste_01.webp"
+dest_files=["res://.godot/imported/acessorio_teste_01.webp-d1b900011c42774d0712d2d5d7e47d7f.ctex"]
 
 [params]
 

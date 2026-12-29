@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://beli8bvh2gn66"
-path="res://.godot/imported/saia_teste_01.webp-94ff3b26de5bff9eec0b311dd52624f4.ctex"
+path="res://.godot/imported/saia_teste_01.webp-b85118b1556728d898f875b410a98ac2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pecas/america_latina/inferior/saia_teste_01.webp"
-dest_files=["res://.godot/imported/saia_teste_01.webp-94ff3b26de5bff9eec0b311dd52624f4.ctex"]
+source_file="res://assets/pecas/#america_norte/inferior/saia_teste_01.webp"
+dest_files=["res://.godot/imported/saia_teste_01.webp-b85118b1556728d898f875b410a98ac2.ctex"]
 
 [params]
 

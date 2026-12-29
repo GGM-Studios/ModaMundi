@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://06b3s1nrovka"
-path="res://.godot/imported/camisa_teste_01.webp-186489e4c0aa6da499666d9b744545e6.ctex"
+path="res://.godot/imported/camisa_teste_01.webp-6a47de65dac77c30b0cd2a54615d209b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pecas/america_latina/superior/camisa_teste_01.webp"
-dest_files=["res://.godot/imported/camisa_teste_01.webp-186489e4c0aa6da499666d9b744545e6.ctex"]
+source_file="res://assets/pecas/#america_norte/superior/camisa_teste_01.webp"
+dest_files=["res://.godot/imported/camisa_teste_01.webp-6a47de65dac77c30b0cd2a54615d209b.ctex"]
 
 [params]
 
