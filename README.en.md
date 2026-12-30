@@ -10,7 +10,7 @@
 
 ## About
 
-**Moda Mundi** is an indie *dress-up* fashion game designed to be light, quick, and visual, especially on mobile. Players put together outfits by mixing pieces from six collections inspired by cultures from different regions, and experiment with **color and texture** in a calm, handcrafted visual style.
+**Moda Mundi** is an indie *dress-up* fashion game designed to be light, quick, and visual, especially on mobile. Players put together outfits by mixing pieces from seven collections inspired by cultures from different regions, and experiment with **color and texture** in a calm, handcrafted visual style.
 
 The project also serves as a **portfolio** for game development and fashion design students.
 
@@ -90,14 +90,15 @@ Capture the outfit, download it as a PNG, and view a gallery of saved outfits.
 
 ## Collections
 
-6 collections, each with 6 to 8 items (36 to 48 total). Each collection is a button labeled with the region's name or icon.
+7 collections, each with 6 to 8 items (42 to 56 total). Each collection is a button labeled with the region's name or icon.
 
 1. North America
 2. Latin America
 3. North Africa
 4. Southern Africa
 5. Asia
-6. Oceania
+6. Europe
+7. Oceania
 
 ## Features
 
@@ -106,7 +107,7 @@ Capture the outfit, download it as a PNG, and view a gallery of saved outfits.
 - Character customization (Free mode)
 - Create outfits by color and texture
 - Handcrafted menus on a single table, with a camera and dedicated scenes for the atelier, counter, and shop
-- 6 collections with cultural context
+- 7 collections with cultural context
 - Requests with a checklist, fame, and a shop
 - Take photos, download them as PNGs, and view them in a gallery
 - Local saving, no login required

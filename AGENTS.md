@@ -58,6 +58,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - **Cor e textura:** a textura (padrão ou estampa) é aplicada sobre a área desenhada da peça e nunca passa para a área transparente.
 - **Memória:** WebP reduz arquivo, mas cada camada ainda vale cerca de 12,5 MB de VRAM. Carregue a peça só quando for selecionada, mais os ícones. Nunca carregue todas.
 - Pastas: `assets/pecas/<regiao>/<tipo>/`. Nome: `<reg>_<peca>_<variante>_<nn>.webp`. ID: `<regiao>/<tipo>/<nome>`. Detalhes em `docs/05-pipeline-de-arte.md`.
+- Sigla da região (`<reg>`): `ano`, `ala`, `naf`, `saf`, `asi`, `eur`, `oce`.
 
 ## Dados
 `DadosPeca`, `DadosConjunto`, `DadosTextura`, `DadosPedido` e `Requisito` (Resources). Campos em `docs/04-dados-e-save.md`.

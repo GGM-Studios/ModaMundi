@@ -1,7 +1,7 @@
 # 01 · Visão geral e escopo
 
 ## O que é
-Moda Mundi (nome provisório) é um jogo 2D de moda para navegador. O jogador monta looks femininos misturando peças inspiradas em culturas de seis regiões do mundo, com liberdade criativa e sem avaliação.
+Moda Mundi (nome provisório) é um jogo 2D de moda para navegador. O jogador monta looks femininos misturando peças inspiradas em culturas de sete regiões do mundo, com liberdade criativa e sem avaliação.
 
 É também portfólio de estudantes de desenvolvimento de jogos e de design de moda.
 
@@ -61,7 +61,7 @@ Início em 20/12/2026. Entrega na primeira semana de fevereiro de 2027. Cronogra
 ## Riscos principais
 | Risco | Mitigação |
 |---|---|
-| Arte feita à mão atrasa (36 a 48 peças) | Uma coleção completa primeiro. Jogo funciona com qualquer número de coleções completas. Placeholders até a arte chegar. |
+| Arte feita à mão atrasa (42 a 56 peças) | Uma coleção completa primeiro. Jogo funciona com qualquer número de coleções completas. Placeholders até a arte chegar. |
 | Memória no celular | Carregar a peça só quando selecionada. Ver [05](05-pipeline-de-arte.md). |
 | Hospedagem limita tamanho de arquivo | Verificar tamanho do export cedo. Ver [06](06-exportacao-e-hospedagem.md). |
 | Pouca disponibilidade de parte da equipe | Tarefas pequenas, sem bloqueios. Ver [09](09-processo-e-rotina.md). |

@@ -71,10 +71,23 @@ assets/pecas/
 ├── norte_africa/
 ├── sul_africa/
 ├── asia/
+├── europa/
 └── oceania/
 ```
 
 Nome **[DECIDIDO]**: `<reg>_<peca>_<variante>_<nn>.webp`, em minúsculas, sem acento e sem espaço. Ex.: `asia/superior/asi_camisa_lisa_01.webp`. O ícone usa o mesmo nome com `_icone`. O ID é o caminho (`asia/superior/asi_camisa_lisa_01`), e os `.tres` seguem as mesmas pastas.
+
+A região entra no nome com 3 letras: as 3 primeiras do nome, ou a primeira letra mais as 2 primeiras da segunda palavra principal.
+
+| Região | Sigla |
+|---|---|
+| América do Norte | `ano` |
+| América Latina | `ala` |
+| Norte da África | `naf` |
+| Sul da África | `saf` |
+| Ásia | `asi` |
+| Europa | `eur` |
+| Oceania | `oce` |
 
 ## Shader de cor e textura **[PROPOSTA, validar no protótipo]**
 ```glsl

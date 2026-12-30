@@ -75,6 +75,7 @@ Tela principal de montagem do look.
 3. Norte da África
 4. Sul da África
 5. Ásia
-6. Oceânia
+6. Europa
+7. Oceânia
 
 Cada uma com 6 a 8 peças, apresentada por botão com nome ou ícone da região.

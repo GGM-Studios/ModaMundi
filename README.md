@@ -10,7 +10,7 @@
 
 ## Sobre
 
-**Moda Mundi** é um jogo indie de moda no estilo *dress-up*, feito para ser leve, rápido e visual, principalmente no celular. O jogador monta looks misturando peças de seis coleções inspiradas em culturas de diferentes regiões, e experimenta **cor e textura**, num visual artesanal e tranquilo.
+**Moda Mundi** é um jogo indie de moda no estilo *dress-up*, feito para ser leve, rápido e visual, principalmente no celular. O jogador monta looks misturando peças de sete coleções inspiradas em culturas de diferentes regiões, e experimenta **cor e textura**, num visual artesanal e tranquilo.
 
 O projeto também é **portfólio** de estudantes de desenvolvimento de jogos e de design de moda.
 
@@ -90,7 +90,7 @@ Captura do look, download em PNG e galeria dos looks salvos.
 
 ## Coleções
 
-7 coleções, cada uma com 6 a 8 peças (36 a 48 no total). Cada coleção é um botão com o nome ou ícone da região.
+7 coleções, cada uma com 6 a 8 peças (42 a 56 no total). Cada coleção é um botão com o nome ou ícone da região.
 
 1. América do Norte
 2. América Latina
