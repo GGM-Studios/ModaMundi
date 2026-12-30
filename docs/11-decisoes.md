@@ -14,7 +14,7 @@ Registre aqui toda decisão importante: o que foi decidido, por quê e quando. I
 | dez/2026 | Estrelas são só ícone de pedido disponível na região | Evitar confusão com avaliação | Decidido |
 | dez/2026 | Dois modos: livre e pedidos | Dar objetivo ao jogo sem tirar a liberdade | Decidido |
 | dez/2026 | Fama é moeda da loja | Dar progressão ao modo pedidos | Decidido |
-| dez/2026 | 6 coleções (América do Norte, América Latina, Norte da África, Sul da África, Ásia, Oceânia), 6 a 8 peças cada | Representar diferentes culturas | Decidido (revisar se a arte atrasar) |
+| dez/2026 | 7 coleções (América do Norte, América Latina, Norte da África, Sul da África, Ásia, Europa, Oceânia), 6 a 8 peças cada | Representar diferentes culturas | Decidido (revisar se a arte atrasar) |
 | dez/2026 | Arte à mão, escaneada e tratada | Valoriza o trabalho de moda | Decidido |
 | dez/2026 | Canvas 1488×2104 px: folha 1654×2339 cortada a 90%, sem redimensionar | Manter escala da arte e alinhar as peças | Decidido |
 | dez/2026 | Peças em tons de cinza, com cor e textura por shader | Muitas combinações sem redesenhar | Decidido |

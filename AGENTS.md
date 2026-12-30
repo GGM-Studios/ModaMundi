@@ -46,7 +46,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - Orientação da tela no celular: paisagem.
 
 ## Coleções
-6 coleções, 6 a 8 peças cada: América do Norte, América Latina, Norte da África, Sul da África, Ásia, Oceânia. O jogo deve funcionar com qualquer número de coleções completas (dados vêm de `DadosPeca`).
+7 coleções, 6 a 8 peças cada: América do Norte, América Latina, Norte da África, Sul da África, Ásia, Europa, Oceania. O jogo deve funcionar com qualquer número de coleções completas (dados vêm de `DadosPeca`).
 
 ## Arte e camadas
 - Peças desenhadas à mão, escaneadas, **em tons de cinza**. Cor e textura entram por shader.

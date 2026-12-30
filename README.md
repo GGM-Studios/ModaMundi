@@ -62,7 +62,7 @@ Sem objetivos. O jogador monta a personagem (cor, olhos, boca, orelhas e mais), 
 ### Modo Pedidos
 Um cliente pede um look em um diálogo rápido. O jogador monta o look no ateliê, entrega e recebe **fama** (com opção de fotografar o look e acessar a loja em seguida).
 
-- **6 pedidos principais** (estrela dourada), um por região.
+- **7 pedidos principais** (estrela dourada), um por região.
 - **Pedidos secundários** (estrela azul), liberados depois dos principais.
 - **Checklist:** varia por pedido e pode combinar tipo de peça, cor, textura e região de origem.
 - A graça está em misturar peças de culturas, cores e padrões diferentes.
@@ -90,14 +90,15 @@ Captura do look, download em PNG e galeria dos looks salvos.
 
 ## Coleções
 
-6 coleções, cada uma com 6 a 8 peças (36 a 48 no total). Cada coleção é um botão com o nome ou ícone da região.
+7 coleções, cada uma com 6 a 8 peças (36 a 48 no total). Cada coleção é um botão com o nome ou ícone da região.
 
 1. América do Norte
 2. América Latina
 3. Norte da África
 4. Sul da África
 5. Ásia
-6. Oceania
+6. Europa
+7. Oceania
 
 ## Funcionalidades
 
@@ -106,7 +107,7 @@ Captura do look, download em PNG e galeria dos looks salvos.
 - Montagem de personagem (Modo Livre)
 - Montagem de look por cor e textura
 - Menus artesanais em mesa única com câmera e cenas dedicadas para ateliê, balcão e loja
-- 6 coleções, com contexto cultural
+- 7 coleções, com contexto cultural
 - Pedidos com checklist, fama e loja
 - Foto com download de PNG e galeria
 - Salvamento local, sem login

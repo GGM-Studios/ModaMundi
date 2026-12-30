@@ -37,8 +37,8 @@ Consequências: interface pensada para toque, sessões curtas, nenhum dado pesso
 **Dentro**
 - Modo livre (com criação de personagem) e modo pedidos.
 - Montagem de look por cor e textura.
-- 6 coleções com 6 a 8 peças cada, com contexto cultural.
-- 6 pedidos principais (um por região) e pedidos secundários.
+- 7 coleções com 6 a 8 peças cada, com contexto cultural.
+- 7 pedidos principais (um por região) e pedidos secundários.
 - Fama como moeda e loja.
 - Foto com download de PNG e galeria.
 - Salvamento local.

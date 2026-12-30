@@ -6,7 +6,7 @@
 - [ ] Modo livre: montar personagem, vestir, tirar foto e baixar PNG.
 - [ ] Modo pedidos: jogar um pedido de cada região, entregar, ganhar fama e comprar uma peça.
 - [ ] O progresso é salvo, e continua ao fechar e reabrir.
-- [ ] 6 coleções, ou menos se combinado, com peças completas e contexto cultural.
+- [ ] 7 coleções, ou menos se combinado, com peças completas e contexto cultural.
 - [ ] Português e inglês funcionam.
 - [ ] Não há nota, ranking ou avaliação em nenhuma tela.
 - [ ] Créditos e licenças no jogo.
