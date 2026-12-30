@@ -49,11 +49,11 @@ O progresso fica em um arquivo JSON em `user://`. Na Web, o Godot guarda `user:/
   "versao": 1,
   "idioma": "pt_BR",
   "fama": 120,
-  "pecas_desbloqueadas": ["asia/superior/camisa_lisa_01", "america_latina/inferior/saia_longa_01"],
+  "pecas_desbloqueadas": ["asia/superior/asi_camisa_lisa_01", "america_latina/inferior/ala_saia_longa_01"],
   "pedidos_concluidos": ["principal_asia"],
   "personagem": { "pele": "#D9B8A0", "olhos": "olhos_03", "boca": "boca_01" },
   "looks": [
-    { "id": "look_001", "camadas": { "superior": { "peca_id": "asia/superior/camisa_lisa_01", "cor": "amarelo", "textura": "listras_01" } } }
+    { "id": "look_001", "camadas": { "superior": { "peca_id": "asia/superior/asi_camisa_lisa_01", "cor": "amarelo", "textura": "listras_01" } } }
   ]
 }
 ```

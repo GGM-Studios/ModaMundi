@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DadosPeca" format=3]
+
+[ext_resource type="Script" path="res://src/data/dados_peca.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "asia/superior/asi_vestido_cima_teste_01"
+nome_chave = "PECA_ASIA_SUPERIOR_VESTIDO_CIMA_TESTE_01_NOME"
+regiao = &"asia"
+tipo = 0
+subtipo = &"camisa"
+camada = 10
+caminho_arte = "res://assets/pecas/asia/superior/asi_vestido_cima_teste_01.webp"
+textura = ""
+descricao_chave = "PECA_ASIA_SUPERIOR_VESTIDO_CIMA_TESTE_01_DESC"
+preco_fama = 10
+desbloqueada_inicial = false

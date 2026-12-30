@@ -57,7 +57,7 @@ Peças que passam por trás do corpo (capa, gola, cabelo comprido) precisam de d
 - **Memória:** na memória de vídeo, cada camada de 1488×2104 ocupa cerca de 12,5 MB (1488 × 2104 × 4 bytes). Por isso só se carrega a peça quando selecionada.
 
 ## Pastas e nomes
-Separadas por região, depois por tipo de peça **[DECIDIDO]**. A região não se repete no nome.
+Separadas por região, depois por tipo de peça **[DECIDIDO]**.
 
 ```
 assets/pecas/
@@ -74,7 +74,7 @@ assets/pecas/
 └── oceania/
 ```
 
-Nome **[PROPOSTA]**: `<peca>_<variante>_<nn>.webp`, em minúsculas, sem acento e sem espaço. Ex.: `asia/superior/camisa_lisa_01.webp`. O ícone usa o mesmo nome com `_icone`. O ID é o caminho (`asia/superior/camisa_lisa_01`), e os `.tres` seguem as mesmas pastas.
+Nome **[DECIDIDO]**: `<reg>_<peca>_<variante>_<nn>.webp`, em minúsculas, sem acento e sem espaço. Ex.: `asia/superior/asi_camisa_lisa_01.webp`. O ícone usa o mesmo nome com `_icone`. O ID é o caminho (`asia/superior/asi_camisa_lisa_01`), e os `.tres` seguem as mesmas pastas.
 
 ## Shader de cor e textura **[PROPOSTA, validar no protótipo]**
 ```glsl

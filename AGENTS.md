@@ -57,7 +57,7 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 - **Botões de roupa:** Superior, Inferior, Completo (veste uma peça superior e uma inferior juntas), Casaco (também moletons, ternos, sobretudos etc.), Calçado e Acessório. Depois de vestidas, as peças são individuais: cada uma é editada e substituída separadamente.
 - **Cor e textura:** a textura (padrão ou estampa) é aplicada sobre a área desenhada da peça e nunca passa para a área transparente.
 - **Memória:** WebP reduz arquivo, mas cada camada ainda vale cerca de 12,5 MB de VRAM. Carregue a peça só quando for selecionada, mais os ícones. Nunca carregue todas.
-- Pastas: `assets/pecas/<regiao>/<tipo>/`, sem região no nome do arquivo. Nome: `<peca>_<variante>_<nn>.webp`. ID: `<regiao>/<tipo>/<nome>`. Detalhes em `docs/05-pipeline-de-arte.md`.
+- Pastas: `assets/pecas/<regiao>/<tipo>/`. Nome: `<reg>_<peca>_<variante>_<nn>.webp`. ID: `<regiao>/<tipo>/<nome>`. Detalhes em `docs/05-pipeline-de-arte.md`.
 
 ## Dados
 `DadosPeca`, `DadosConjunto`, `DadosTextura`, `DadosPedido` e `Requisito` (Resources). Campos em `docs/04-dados-e-save.md`.
@@ -97,4 +97,4 @@ Decidido com a equipe. Vale para menus, ateliê, placeholders e telas finais.
 Telemetria, login, ranking e nota, forma de peças de roupa, gerador procedural de pedidos.
 
 ## Pendências (não invente)
-Nome final, licenças, como a arte da interface será feita e entrará no jogo, detalhes do fichário, nomes de arquivo, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.
+Nome final, licenças, como a arte da interface será feita e entrará no jogo, detalhes do fichário, links da equipe, fontes tipográficas, sons e músicas, regra de desbloqueio de peças `[A CONFIRMAR]`, quais coleções entram no primeiro lote de peças reais.
